@@ -1,0 +1,1126 @@
+CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
+Type-checking miniz
+Type-checking verify_adler32_with_spec
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Starting Bounded Model Checking
+Passing problem to propositional reduction
+converting SSA
+Running propositional reduction
+SAT checker: instance is UNSATISFIABLE
+
+** Results:
+../../miniz.c function mz_adler32
+[mz_adler32.unwind.0] line 48 unwinding assertion loop 0: SUCCESS
+[mz_adler32.pointer_dereference.1] line 50 dereference failure: pointer NULL in ptr[(signed long int)0]: SUCCESS
+[mz_adler32.pointer_dereference.2] line 50 dereference failure: pointer invalid in ptr[(signed long int)0]: SUCCESS
+[mz_adler32.pointer_dereference.3] line 50 dereference failure: deallocated dynamic object in ptr[(signed long int)0]: SUCCESS
+[mz_adler32.pointer_dereference.4] line 50 dereference failure: dead object in ptr[(signed long int)0]: SUCCESS
+[mz_adler32.pointer_dereference.5] line 50 dereference failure: pointer outside object bounds in ptr[(signed long int)0]: SUCCESS
+[mz_adler32.pointer_dereference.6] line 50 dereference failure: invalid integer address in ptr[(signed long int)0]: SUCCESS
+[mz_adler32.pointer_dereference.7] line 51 dereference failure: pointer NULL in ptr[(signed long int)1]: SUCCESS
+[mz_adler32.pointer_dereference.8] line 51 dereference failure: pointer invalid in ptr[(signed long int)1]: SUCCESS
+[mz_adler32.pointer_dereference.9] line 51 dereference failure: deallocated dynamic object in ptr[(signed long int)1]: SUCCESS
+[mz_adler32.pointer_dereference.10] line 51 dereference failure: dead object in ptr[(signed long int)1]: SUCCESS
+[mz_adler32.pointer_dereference.11] line 51 dereference failure: pointer outside object bounds in ptr[(signed long int)1]: SUCCESS
+[mz_adler32.pointer_dereference.12] line 51 dereference failure: invalid integer address in ptr[(signed long int)1]: SUCCESS
+[mz_adler32.pointer_dereference.13] line 52 dereference failure: pointer NULL in ptr[(signed long int)2]: SUCCESS
+[mz_adler32.pointer_dereference.14] line 52 dereference failure: pointer invalid in ptr[(signed long int)2]: SUCCESS
+[mz_adler32.pointer_dereference.15] line 52 dereference failure: deallocated dynamic object in ptr[(signed long int)2]: SUCCESS
+[mz_adler32.pointer_dereference.16] line 52 dereference failure: dead object in ptr[(signed long int)2]: SUCCESS
+[mz_adler32.pointer_dereference.17] line 52 dereference failure: pointer outside object bounds in ptr[(signed long int)2]: SUCCESS
+[mz_adler32.pointer_dereference.18] line 52 dereference failure: invalid integer address in ptr[(signed long int)2]: SUCCESS
+[mz_adler32.pointer_dereference.19] line 53 dereference failure: pointer NULL in ptr[(signed long int)3]: SUCCESS
+[mz_adler32.pointer_dereference.20] line 53 dereference failure: pointer invalid in ptr[(signed long int)3]: SUCCESS
+[mz_adler32.pointer_dereference.21] line 53 dereference failure: deallocated dynamic object in ptr[(signed long int)3]: SUCCESS
+[mz_adler32.pointer_dereference.22] line 53 dereference failure: dead object in ptr[(signed long int)3]: SUCCESS
+[mz_adler32.pointer_dereference.23] line 53 dereference failure: pointer outside object bounds in ptr[(signed long int)3]: SUCCESS
+[mz_adler32.pointer_dereference.24] line 53 dereference failure: invalid integer address in ptr[(signed long int)3]: SUCCESS
+[mz_adler32.pointer_dereference.25] line 54 dereference failure: pointer NULL in ptr[(signed long int)4]: SUCCESS
+[mz_adler32.pointer_dereference.26] line 54 dereference failure: pointer invalid in ptr[(signed long int)4]: SUCCESS
+[mz_adler32.pointer_dereference.27] line 54 dereference failure: deallocated dynamic object in ptr[(signed long int)4]: SUCCESS
+[mz_adler32.pointer_dereference.28] line 54 dereference failure: dead object in ptr[(signed long int)4]: SUCCESS
+[mz_adler32.pointer_dereference.29] line 54 dereference failure: pointer outside object bounds in ptr[(signed long int)4]: SUCCESS
+[mz_adler32.pointer_dereference.30] line 54 dereference failure: invalid integer address in ptr[(signed long int)4]: SUCCESS
+[mz_adler32.pointer_dereference.31] line 55 dereference failure: pointer NULL in ptr[(signed long int)5]: SUCCESS
+[mz_adler32.pointer_dereference.32] line 55 dereference failure: pointer invalid in ptr[(signed long int)5]: SUCCESS
+[mz_adler32.pointer_dereference.33] line 55 dereference failure: deallocated dynamic object in ptr[(signed long int)5]: SUCCESS
+[mz_adler32.pointer_dereference.34] line 55 dereference failure: dead object in ptr[(signed long int)5]: SUCCESS
+[mz_adler32.pointer_dereference.35] line 55 dereference failure: pointer outside object bounds in ptr[(signed long int)5]: SUCCESS
+[mz_adler32.pointer_dereference.36] line 55 dereference failure: invalid integer address in ptr[(signed long int)5]: SUCCESS
+[mz_adler32.pointer_dereference.37] line 56 dereference failure: pointer NULL in ptr[(signed long int)6]: SUCCESS
+[mz_adler32.pointer_dereference.38] line 56 dereference failure: pointer invalid in ptr[(signed long int)6]: SUCCESS
+[mz_adler32.pointer_dereference.39] line 56 dereference failure: deallocated dynamic object in ptr[(signed long int)6]: SUCCESS
+[mz_adler32.pointer_dereference.40] line 56 dereference failure: dead object in ptr[(signed long int)6]: SUCCESS
+[mz_adler32.pointer_dereference.41] line 56 dereference failure: pointer outside object bounds in ptr[(signed long int)6]: SUCCESS
+[mz_adler32.pointer_dereference.42] line 56 dereference failure: invalid integer address in ptr[(signed long int)6]: SUCCESS
+[mz_adler32.pointer_dereference.43] line 57 dereference failure: pointer NULL in ptr[(signed long int)7]: SUCCESS
+[mz_adler32.pointer_dereference.44] line 57 dereference failure: pointer invalid in ptr[(signed long int)7]: SUCCESS
+[mz_adler32.pointer_dereference.45] line 57 dereference failure: deallocated dynamic object in ptr[(signed long int)7]: SUCCESS
+[mz_adler32.pointer_dereference.46] line 57 dereference failure: dead object in ptr[(signed long int)7]: SUCCESS
+[mz_adler32.pointer_dereference.47] line 57 dereference failure: pointer outside object bounds in ptr[(signed long int)7]: SUCCESS
+[mz_adler32.pointer_dereference.48] line 57 dereference failure: invalid integer address in ptr[(signed long int)7]: SUCCESS
+[mz_adler32.unwind.1] line 59 unwinding assertion loop 1: SUCCESS
+[mz_adler32.pointer_dereference.49] line 60 dereference failure: pointer NULL in *tmp_post_ptr: SUCCESS
+[mz_adler32.pointer_dereference.50] line 60 dereference failure: pointer invalid in *tmp_post_ptr: SUCCESS
+[mz_adler32.pointer_dereference.51] line 60 dereference failure: deallocated dynamic object in *tmp_post_ptr: SUCCESS
+[mz_adler32.pointer_dereference.52] line 60 dereference failure: dead object in *tmp_post_ptr: SUCCESS
+[mz_adler32.pointer_dereference.53] line 60 dereference failure: pointer outside object bounds in *tmp_post_ptr: SUCCESS
+[mz_adler32.pointer_dereference.54] line 60 dereference failure: invalid integer address in *tmp_post_ptr: SUCCESS
+
+../../miniz.c function mz_compress2
+[mz_compress2.pointer_dereference.1] line 325 dereference failure: pointer NULL in *pDest_len: SUCCESS
+[mz_compress2.pointer_dereference.2] line 325 dereference failure: pointer invalid in *pDest_len: SUCCESS
+[mz_compress2.pointer_dereference.3] line 325 dereference failure: deallocated dynamic object in *pDest_len: SUCCESS
+[mz_compress2.pointer_dereference.4] line 325 dereference failure: dead object in *pDest_len: SUCCESS
+[mz_compress2.pointer_dereference.5] line 325 dereference failure: pointer outside object bounds in *pDest_len: SUCCESS
+[mz_compress2.pointer_dereference.6] line 325 dereference failure: invalid integer address in *pDest_len: SUCCESS
+[mz_compress2.pointer_dereference.7] line 331 dereference failure: pointer NULL in *pDest_len: SUCCESS
+[mz_compress2.pointer_dereference.8] line 331 dereference failure: pointer invalid in *pDest_len: SUCCESS
+[mz_compress2.pointer_dereference.9] line 331 dereference failure: deallocated dynamic object in *pDest_len: SUCCESS
+[mz_compress2.pointer_dereference.10] line 331 dereference failure: dead object in *pDest_len: SUCCESS
+[mz_compress2.pointer_dereference.11] line 331 dereference failure: pointer outside object bounds in *pDest_len: SUCCESS
+[mz_compress2.pointer_dereference.12] line 331 dereference failure: invalid integer address in *pDest_len: SUCCESS
+[mz_compress2.pointer_dereference.13] line 344 dereference failure: pointer NULL in *pDest_len: SUCCESS
+[mz_compress2.pointer_dereference.14] line 344 dereference failure: pointer invalid in *pDest_len: SUCCESS
+[mz_compress2.pointer_dereference.15] line 344 dereference failure: deallocated dynamic object in *pDest_len: SUCCESS
+[mz_compress2.pointer_dereference.16] line 344 dereference failure: dead object in *pDest_len: SUCCESS
+[mz_compress2.pointer_dereference.17] line 344 dereference failure: pointer outside object bounds in *pDest_len: SUCCESS
+[mz_compress2.pointer_dereference.18] line 344 dereference failure: invalid integer address in *pDest_len: SUCCESS
+
+../../miniz.c function mz_crc32
+[mz_crc32.array_bounds.1] line 142 array 's_crc_table' upper bound in s_crc_table[(signed long int)((crc32 ^ (unsigned int)pByte_buf[(signed long int)0]) & (unsigned int)0xFF)]: SUCCESS
+[mz_crc32.pointer_dereference.1] line 142 dereference failure: pointer NULL in pByte_buf[(signed long int)0]: SUCCESS
+[mz_crc32.pointer_dereference.2] line 142 dereference failure: pointer invalid in pByte_buf[(signed long int)0]: SUCCESS
+[mz_crc32.pointer_dereference.3] line 142 dereference failure: deallocated dynamic object in pByte_buf[(signed long int)0]: SUCCESS
+[mz_crc32.pointer_dereference.4] line 142 dereference failure: dead object in pByte_buf[(signed long int)0]: SUCCESS
+[mz_crc32.pointer_dereference.5] line 142 dereference failure: pointer outside object bounds in pByte_buf[(signed long int)0]: SUCCESS
+[mz_crc32.pointer_dereference.6] line 142 dereference failure: invalid integer address in pByte_buf[(signed long int)0]: SUCCESS
+[mz_crc32.array_bounds.2] line 143 array 's_crc_table' upper bound in s_crc_table[(signed long int)((crc32 ^ (unsigned int)pByte_buf[(signed long int)1]) & (unsigned int)0xFF)]: SUCCESS
+[mz_crc32.pointer_dereference.7] line 143 dereference failure: pointer NULL in pByte_buf[(signed long int)1]: SUCCESS
+[mz_crc32.pointer_dereference.8] line 143 dereference failure: pointer invalid in pByte_buf[(signed long int)1]: SUCCESS
+[mz_crc32.pointer_dereference.9] line 143 dereference failure: deallocated dynamic object in pByte_buf[(signed long int)1]: SUCCESS
+[mz_crc32.pointer_dereference.10] line 143 dereference failure: dead object in pByte_buf[(signed long int)1]: SUCCESS
+[mz_crc32.pointer_dereference.11] line 143 dereference failure: pointer outside object bounds in pByte_buf[(signed long int)1]: SUCCESS
+[mz_crc32.pointer_dereference.12] line 143 dereference failure: invalid integer address in pByte_buf[(signed long int)1]: SUCCESS
+[mz_crc32.array_bounds.3] line 144 array 's_crc_table' upper bound in s_crc_table[(signed long int)((crc32 ^ (unsigned int)pByte_buf[(signed long int)2]) & (unsigned int)0xFF)]: SUCCESS
+[mz_crc32.pointer_dereference.13] line 144 dereference failure: pointer NULL in pByte_buf[(signed long int)2]: SUCCESS
+[mz_crc32.pointer_dereference.14] line 144 dereference failure: pointer invalid in pByte_buf[(signed long int)2]: SUCCESS
+[mz_crc32.pointer_dereference.15] line 144 dereference failure: deallocated dynamic object in pByte_buf[(signed long int)2]: SUCCESS
+[mz_crc32.pointer_dereference.16] line 144 dereference failure: dead object in pByte_buf[(signed long int)2]: SUCCESS
+[mz_crc32.pointer_dereference.17] line 144 dereference failure: pointer outside object bounds in pByte_buf[(signed long int)2]: SUCCESS
+[mz_crc32.pointer_dereference.18] line 144 dereference failure: invalid integer address in pByte_buf[(signed long int)2]: SUCCESS
+[mz_crc32.array_bounds.4] line 145 array 's_crc_table' upper bound in s_crc_table[(signed long int)((crc32 ^ (unsigned int)pByte_buf[(signed long int)3]) & (unsigned int)0xFF)]: SUCCESS
+[mz_crc32.pointer_dereference.19] line 145 dereference failure: pointer NULL in pByte_buf[(signed long int)3]: SUCCESS
+[mz_crc32.pointer_dereference.20] line 145 dereference failure: pointer invalid in pByte_buf[(signed long int)3]: SUCCESS
+[mz_crc32.pointer_dereference.21] line 145 dereference failure: deallocated dynamic object in pByte_buf[(signed long int)3]: SUCCESS
+[mz_crc32.pointer_dereference.22] line 145 dereference failure: dead object in pByte_buf[(signed long int)3]: SUCCESS
+[mz_crc32.pointer_dereference.23] line 145 dereference failure: pointer outside object bounds in pByte_buf[(signed long int)3]: SUCCESS
+[mz_crc32.pointer_dereference.24] line 145 dereference failure: invalid integer address in pByte_buf[(signed long int)3]: SUCCESS
+[mz_crc32.array_bounds.5] line 152 array 's_crc_table' upper bound in s_crc_table[(signed long int)((crc32 ^ (unsigned int)pByte_buf[(signed long int)0]) & (unsigned int)0xFF)]: SUCCESS
+[mz_crc32.pointer_dereference.25] line 152 dereference failure: pointer NULL in pByte_buf[(signed long int)0]: SUCCESS
+[mz_crc32.pointer_dereference.26] line 152 dereference failure: pointer invalid in pByte_buf[(signed long int)0]: SUCCESS
+[mz_crc32.pointer_dereference.27] line 152 dereference failure: deallocated dynamic object in pByte_buf[(signed long int)0]: SUCCESS
+[mz_crc32.pointer_dereference.28] line 152 dereference failure: dead object in pByte_buf[(signed long int)0]: SUCCESS
+[mz_crc32.pointer_dereference.29] line 152 dereference failure: pointer outside object bounds in pByte_buf[(signed long int)0]: SUCCESS
+[mz_crc32.pointer_dereference.30] line 152 dereference failure: invalid integer address in pByte_buf[(signed long int)0]: SUCCESS
+
+../../miniz.c function mz_deflate
+[mz_deflate.pointer_dereference.1] line 247 dereference failure: pointer NULL in pStream->state: SUCCESS
+[mz_deflate.pointer_dereference.2] line 247 dereference failure: pointer invalid in pStream->state: SUCCESS
+[mz_deflate.pointer_dereference.3] line 247 dereference failure: deallocated dynamic object in pStream->state: SUCCESS
+[mz_deflate.pointer_dereference.4] line 247 dereference failure: dead object in pStream->state: SUCCESS
+[mz_deflate.pointer_dereference.5] line 247 dereference failure: pointer outside object bounds in pStream->state: SUCCESS
+[mz_deflate.pointer_dereference.6] line 247 dereference failure: invalid integer address in pStream->state: SUCCESS
+[mz_deflate.pointer_dereference.7] line 247 dereference failure: pointer NULL in pStream->next_out: SUCCESS
+[mz_deflate.pointer_dereference.8] line 247 dereference failure: pointer invalid in pStream->next_out: SUCCESS
+[mz_deflate.pointer_dereference.9] line 247 dereference failure: deallocated dynamic object in pStream->next_out: SUCCESS
+[mz_deflate.pointer_dereference.10] line 247 dereference failure: dead object in pStream->next_out: SUCCESS
+[mz_deflate.pointer_dereference.11] line 247 dereference failure: pointer outside object bounds in pStream->next_out: SUCCESS
+[mz_deflate.pointer_dereference.12] line 247 dereference failure: invalid integer address in pStream->next_out: SUCCESS
+[mz_deflate.pointer_dereference.13] line 249 dereference failure: pointer NULL in pStream->avail_out: SUCCESS
+[mz_deflate.pointer_dereference.14] line 249 dereference failure: pointer invalid in pStream->avail_out: SUCCESS
+[mz_deflate.pointer_dereference.15] line 249 dereference failure: deallocated dynamic object in pStream->avail_out: SUCCESS
+[mz_deflate.pointer_dereference.16] line 249 dereference failure: dead object in pStream->avail_out: SUCCESS
+[mz_deflate.pointer_dereference.17] line 249 dereference failure: pointer outside object bounds in pStream->avail_out: SUCCESS
+[mz_deflate.pointer_dereference.18] line 249 dereference failure: invalid integer address in pStream->avail_out: SUCCESS
+[mz_deflate.pointer_dereference.19] line 255 dereference failure: pointer NULL in pStream->state: SUCCESS
+[mz_deflate.pointer_dereference.20] line 255 dereference failure: pointer invalid in pStream->state: SUCCESS
+[mz_deflate.pointer_dereference.21] line 255 dereference failure: deallocated dynamic object in pStream->state: SUCCESS
+[mz_deflate.pointer_dereference.22] line 255 dereference failure: dead object in pStream->state: SUCCESS
+[mz_deflate.pointer_dereference.23] line 255 dereference failure: pointer outside object bounds in pStream->state: SUCCESS
+[mz_deflate.pointer_dereference.24] line 255 dereference failure: invalid integer address in pStream->state: SUCCESS
+[mz_deflate.pointer_dereference.25] line 255 dereference failure: pointer NULL in ((tdefl_compressor *)pStream->state)->m_prev_return_status: SUCCESS
+[mz_deflate.pointer_dereference.26] line 255 dereference failure: pointer invalid in ((tdefl_compressor *)pStream->state)->m_prev_return_status: SUCCESS
+[mz_deflate.pointer_dereference.27] line 255 dereference failure: deallocated dynamic object in ((tdefl_compressor *)pStream->state)->m_prev_return_status: SUCCESS
+[mz_deflate.pointer_dereference.28] line 255 dereference failure: dead object in ((tdefl_compressor *)pStream->state)->m_prev_return_status: SUCCESS
+[mz_deflate.pointer_dereference.29] line 255 dereference failure: pointer outside object bounds in ((tdefl_compressor *)pStream->state)->m_prev_return_status: SUCCESS
+[mz_deflate.pointer_dereference.30] line 255 dereference failure: invalid integer address in ((tdefl_compressor *)pStream->state)->m_prev_return_status: SUCCESS
+[mz_deflate.pointer_dereference.31] line 258 dereference failure: pointer NULL in pStream->total_in: SUCCESS
+[mz_deflate.pointer_dereference.32] line 258 dereference failure: pointer invalid in pStream->total_in: SUCCESS
+[mz_deflate.pointer_dereference.33] line 258 dereference failure: deallocated dynamic object in pStream->total_in: SUCCESS
+[mz_deflate.pointer_dereference.34] line 258 dereference failure: dead object in pStream->total_in: SUCCESS
+[mz_deflate.pointer_dereference.35] line 258 dereference failure: pointer outside object bounds in pStream->total_in: SUCCESS
+[mz_deflate.pointer_dereference.36] line 258 dereference failure: invalid integer address in pStream->total_in: SUCCESS
+[mz_deflate.pointer_dereference.37] line 259 dereference failure: pointer NULL in pStream->total_out: SUCCESS
+[mz_deflate.pointer_dereference.38] line 259 dereference failure: pointer invalid in pStream->total_out: SUCCESS
+[mz_deflate.pointer_dereference.39] line 259 dereference failure: deallocated dynamic object in pStream->total_out: SUCCESS
+[mz_deflate.pointer_dereference.40] line 259 dereference failure: dead object in pStream->total_out: SUCCESS
+[mz_deflate.pointer_dereference.41] line 259 dereference failure: pointer outside object bounds in pStream->total_out: SUCCESS
+[mz_deflate.pointer_dereference.42] line 259 dereference failure: invalid integer address in pStream->total_out: SUCCESS
+[mz_deflate.pointer_dereference.43] line 263 dereference failure: pointer NULL in pStream->avail_in: SUCCESS
+[mz_deflate.pointer_dereference.44] line 263 dereference failure: pointer invalid in pStream->avail_in: SUCCESS
+[mz_deflate.pointer_dereference.45] line 263 dereference failure: deallocated dynamic object in pStream->avail_in: SUCCESS
+[mz_deflate.pointer_dereference.46] line 263 dereference failure: dead object in pStream->avail_in: SUCCESS
+[mz_deflate.pointer_dereference.47] line 263 dereference failure: pointer outside object bounds in pStream->avail_in: SUCCESS
+[mz_deflate.pointer_dereference.48] line 263 dereference failure: invalid integer address in pStream->avail_in: SUCCESS
+[mz_deflate.pointer_dereference.49] line 264 dereference failure: pointer NULL in pStream->avail_out: SUCCESS
+[mz_deflate.pointer_dereference.50] line 264 dereference failure: pointer invalid in pStream->avail_out: SUCCESS
+[mz_deflate.pointer_dereference.51] line 264 dereference failure: deallocated dynamic object in pStream->avail_out: SUCCESS
+[mz_deflate.pointer_dereference.52] line 264 dereference failure: dead object in pStream->avail_out: SUCCESS
+[mz_deflate.pointer_dereference.53] line 264 dereference failure: pointer outside object bounds in pStream->avail_out: SUCCESS
+[mz_deflate.pointer_dereference.54] line 264 dereference failure: invalid integer address in pStream->avail_out: SUCCESS
+[mz_deflate.pointer_dereference.55] line 266 dereference failure: pointer NULL in pStream->state: SUCCESS
+[mz_deflate.pointer_dereference.56] line 266 dereference failure: pointer invalid in pStream->state: SUCCESS
+[mz_deflate.pointer_dereference.57] line 266 dereference failure: deallocated dynamic object in pStream->state: SUCCESS
+[mz_deflate.pointer_dereference.58] line 266 dereference failure: dead object in pStream->state: SUCCESS
+[mz_deflate.pointer_dereference.59] line 266 dereference failure: pointer outside object bounds in pStream->state: SUCCESS
+[mz_deflate.pointer_dereference.60] line 266 dereference failure: invalid integer address in pStream->state: SUCCESS
+[mz_deflate.pointer_dereference.61] line 266 dereference failure: pointer NULL in pStream->next_in: SUCCESS
+[mz_deflate.pointer_dereference.62] line 266 dereference failure: pointer invalid in pStream->next_in: SUCCESS
+[mz_deflate.pointer_dereference.63] line 266 dereference failure: deallocated dynamic object in pStream->next_in: SUCCESS
+[mz_deflate.pointer_dereference.64] line 266 dereference failure: dead object in pStream->next_in: SUCCESS
+[mz_deflate.pointer_dereference.65] line 266 dereference failure: pointer outside object bounds in pStream->next_in: SUCCESS
+[mz_deflate.pointer_dereference.66] line 266 dereference failure: invalid integer address in pStream->next_in: SUCCESS
+[mz_deflate.pointer_dereference.67] line 266 dereference failure: pointer NULL in pStream->next_out: SUCCESS
+[mz_deflate.pointer_dereference.68] line 266 dereference failure: pointer invalid in pStream->next_out: SUCCESS
+[mz_deflate.pointer_dereference.69] line 266 dereference failure: deallocated dynamic object in pStream->next_out: SUCCESS
+[mz_deflate.pointer_dereference.70] line 266 dereference failure: dead object in pStream->next_out: SUCCESS
+[mz_deflate.pointer_dereference.71] line 266 dereference failure: pointer outside object bounds in pStream->next_out: SUCCESS
+[mz_deflate.pointer_dereference.72] line 266 dereference failure: invalid integer address in pStream->next_out: SUCCESS
+[mz_deflate.pointer_dereference.73] line 267 dereference failure: pointer NULL in pStream->next_in: SUCCESS
+[mz_deflate.pointer_dereference.74] line 267 dereference failure: pointer invalid in pStream->next_in: SUCCESS
+[mz_deflate.pointer_dereference.75] line 267 dereference failure: deallocated dynamic object in pStream->next_in: SUCCESS
+[mz_deflate.pointer_dereference.76] line 267 dereference failure: dead object in pStream->next_in: SUCCESS
+[mz_deflate.pointer_dereference.77] line 267 dereference failure: pointer outside object bounds in pStream->next_in: SUCCESS
+[mz_deflate.pointer_dereference.78] line 267 dereference failure: invalid integer address in pStream->next_in: SUCCESS
+[mz_deflate.pointer_dereference.79] line 268 dereference failure: pointer NULL in pStream->avail_in: SUCCESS
+[mz_deflate.pointer_dereference.80] line 268 dereference failure: pointer invalid in pStream->avail_in: SUCCESS
+[mz_deflate.pointer_dereference.81] line 268 dereference failure: deallocated dynamic object in pStream->avail_in: SUCCESS
+[mz_deflate.pointer_dereference.82] line 268 dereference failure: dead object in pStream->avail_in: SUCCESS
+[mz_deflate.pointer_dereference.83] line 268 dereference failure: pointer outside object bounds in pStream->avail_in: SUCCESS
+[mz_deflate.pointer_dereference.84] line 268 dereference failure: invalid integer address in pStream->avail_in: SUCCESS
+[mz_deflate.pointer_dereference.85] line 269 dereference failure: pointer NULL in pStream->total_in: SUCCESS
+[mz_deflate.pointer_dereference.86] line 269 dereference failure: pointer invalid in pStream->total_in: SUCCESS
+[mz_deflate.pointer_dereference.87] line 269 dereference failure: deallocated dynamic object in pStream->total_in: SUCCESS
+[mz_deflate.pointer_dereference.88] line 269 dereference failure: dead object in pStream->total_in: SUCCESS
+[mz_deflate.pointer_dereference.89] line 269 dereference failure: pointer outside object bounds in pStream->total_in: SUCCESS
+[mz_deflate.pointer_dereference.90] line 269 dereference failure: invalid integer address in pStream->total_in: SUCCESS
+[mz_deflate.pointer_dereference.91] line 270 dereference failure: pointer NULL in pStream->state: SUCCESS
+[mz_deflate.pointer_dereference.92] line 270 dereference failure: pointer invalid in pStream->state: SUCCESS
+[mz_deflate.pointer_dereference.93] line 270 dereference failure: deallocated dynamic object in pStream->state: SUCCESS
+[mz_deflate.pointer_dereference.94] line 270 dereference failure: dead object in pStream->state: SUCCESS
+[mz_deflate.pointer_dereference.95] line 270 dereference failure: pointer outside object bounds in pStream->state: SUCCESS
+[mz_deflate.pointer_dereference.96] line 270 dereference failure: invalid integer address in pStream->state: SUCCESS
+[mz_deflate.pointer_dereference.97] line 270 dereference failure: pointer NULL in pStream->adler: SUCCESS
+[mz_deflate.pointer_dereference.98] line 270 dereference failure: pointer invalid in pStream->adler: SUCCESS
+[mz_deflate.pointer_dereference.99] line 270 dereference failure: deallocated dynamic object in pStream->adler: SUCCESS
+[mz_deflate.pointer_dereference.100] line 270 dereference failure: dead object in pStream->adler: SUCCESS
+[mz_deflate.pointer_dereference.101] line 270 dereference failure: pointer outside object bounds in pStream->adler: SUCCESS
+[mz_deflate.pointer_dereference.102] line 270 dereference failure: invalid integer address in pStream->adler: SUCCESS
+[mz_deflate.pointer_dereference.103] line 272 dereference failure: pointer NULL in pStream->next_out: SUCCESS
+[mz_deflate.pointer_dereference.104] line 272 dereference failure: pointer invalid in pStream->next_out: SUCCESS
+[mz_deflate.pointer_dereference.105] line 272 dereference failure: deallocated dynamic object in pStream->next_out: SUCCESS
+[mz_deflate.pointer_dereference.106] line 272 dereference failure: dead object in pStream->next_out: SUCCESS
+[mz_deflate.pointer_dereference.107] line 272 dereference failure: pointer outside object bounds in pStream->next_out: SUCCESS
+[mz_deflate.pointer_dereference.108] line 272 dereference failure: invalid integer address in pStream->next_out: SUCCESS
+[mz_deflate.pointer_dereference.109] line 273 dereference failure: pointer NULL in pStream->avail_out: SUCCESS
+[mz_deflate.pointer_dereference.110] line 273 dereference failure: pointer invalid in pStream->avail_out: SUCCESS
+[mz_deflate.pointer_dereference.111] line 273 dereference failure: deallocated dynamic object in pStream->avail_out: SUCCESS
+[mz_deflate.pointer_dereference.112] line 273 dereference failure: dead object in pStream->avail_out: SUCCESS
+[mz_deflate.pointer_dereference.113] line 273 dereference failure: pointer outside object bounds in pStream->avail_out: SUCCESS
+[mz_deflate.pointer_dereference.114] line 273 dereference failure: invalid integer address in pStream->avail_out: SUCCESS
+[mz_deflate.pointer_dereference.115] line 274 dereference failure: pointer NULL in pStream->total_out: SUCCESS
+[mz_deflate.pointer_dereference.116] line 274 dereference failure: pointer invalid in pStream->total_out: SUCCESS
+[mz_deflate.pointer_dereference.117] line 274 dereference failure: deallocated dynamic object in pStream->total_out: SUCCESS
+[mz_deflate.pointer_dereference.118] line 274 dereference failure: dead object in pStream->total_out: SUCCESS
+[mz_deflate.pointer_dereference.119] line 274 dereference failure: pointer outside object bounds in pStream->total_out: SUCCESS
+[mz_deflate.pointer_dereference.120] line 274 dereference failure: invalid integer address in pStream->total_out: SUCCESS
+[mz_deflate.pointer_dereference.121] line 286 dereference failure: pointer NULL in pStream->avail_out: SUCCESS
+[mz_deflate.pointer_dereference.122] line 286 dereference failure: pointer invalid in pStream->avail_out: SUCCESS
+[mz_deflate.pointer_dereference.123] line 286 dereference failure: deallocated dynamic object in pStream->avail_out: SUCCESS
+[mz_deflate.pointer_dereference.124] line 286 dereference failure: dead object in pStream->avail_out: SUCCESS
+[mz_deflate.pointer_dereference.125] line 286 dereference failure: pointer outside object bounds in pStream->avail_out: SUCCESS
+[mz_deflate.pointer_dereference.126] line 286 dereference failure: invalid integer address in pStream->avail_out: SUCCESS
+[mz_deflate.pointer_dereference.127] line 288 dereference failure: pointer NULL in pStream->avail_in: SUCCESS
+[mz_deflate.pointer_dereference.128] line 288 dereference failure: pointer invalid in pStream->avail_in: SUCCESS
+[mz_deflate.pointer_dereference.129] line 288 dereference failure: deallocated dynamic object in pStream->avail_in: SUCCESS
+[mz_deflate.pointer_dereference.130] line 288 dereference failure: dead object in pStream->avail_in: SUCCESS
+[mz_deflate.pointer_dereference.131] line 288 dereference failure: pointer outside object bounds in pStream->avail_in: SUCCESS
+[mz_deflate.pointer_dereference.132] line 288 dereference failure: invalid integer address in pStream->avail_in: SUCCESS
+[mz_deflate.pointer_dereference.133] line 290 dereference failure: pointer NULL in pStream->total_in: SUCCESS
+[mz_deflate.pointer_dereference.134] line 290 dereference failure: pointer invalid in pStream->total_in: SUCCESS
+[mz_deflate.pointer_dereference.135] line 290 dereference failure: deallocated dynamic object in pStream->total_in: SUCCESS
+[mz_deflate.pointer_dereference.136] line 290 dereference failure: dead object in pStream->total_in: SUCCESS
+[mz_deflate.pointer_dereference.137] line 290 dereference failure: pointer outside object bounds in pStream->total_in: SUCCESS
+[mz_deflate.pointer_dereference.138] line 290 dereference failure: invalid integer address in pStream->total_in: SUCCESS
+[mz_deflate.pointer_dereference.139] line 290 dereference failure: pointer NULL in pStream->total_out: SUCCESS
+[mz_deflate.pointer_dereference.140] line 290 dereference failure: pointer invalid in pStream->total_out: SUCCESS
+[mz_deflate.pointer_dereference.141] line 290 dereference failure: deallocated dynamic object in pStream->total_out: SUCCESS
+[mz_deflate.pointer_dereference.142] line 290 dereference failure: dead object in pStream->total_out: SUCCESS
+[mz_deflate.pointer_dereference.143] line 290 dereference failure: pointer outside object bounds in pStream->total_out: SUCCESS
+[mz_deflate.pointer_dereference.144] line 290 dereference failure: invalid integer address in pStream->total_out: SUCCESS
+
+../../miniz.c function mz_deflateEnd
+[mz_deflateEnd.pointer_dereference.1] line 303 dereference failure: pointer NULL in pStream->state: SUCCESS
+[mz_deflateEnd.pointer_dereference.2] line 303 dereference failure: pointer invalid in pStream->state: SUCCESS
+[mz_deflateEnd.pointer_dereference.3] line 303 dereference failure: deallocated dynamic object in pStream->state: SUCCESS
+[mz_deflateEnd.pointer_dereference.4] line 303 dereference failure: dead object in pStream->state: SUCCESS
+[mz_deflateEnd.pointer_dereference.5] line 303 dereference failure: pointer outside object bounds in pStream->state: SUCCESS
+[mz_deflateEnd.pointer_dereference.6] line 303 dereference failure: invalid integer address in pStream->state: SUCCESS
+[mz_deflateEnd.pointer_dereference.7] line 305 dereference failure: pointer NULL in pStream->zfree: SUCCESS
+[mz_deflateEnd.pointer_dereference.8] line 305 dereference failure: pointer invalid in pStream->zfree: SUCCESS
+[mz_deflateEnd.pointer_dereference.9] line 305 dereference failure: deallocated dynamic object in pStream->zfree: SUCCESS
+[mz_deflateEnd.pointer_dereference.10] line 305 dereference failure: dead object in pStream->zfree: SUCCESS
+[mz_deflateEnd.pointer_dereference.11] line 305 dereference failure: pointer outside object bounds in pStream->zfree: SUCCESS
+[mz_deflateEnd.pointer_dereference.12] line 305 dereference failure: invalid integer address in pStream->zfree: SUCCESS
+[mz_deflateEnd.pointer_dereference.13] line 305 dereference failure: pointer NULL in pStream->zfree: SUCCESS
+[mz_deflateEnd.pointer_dereference.14] line 305 dereference failure: pointer invalid in pStream->zfree: SUCCESS
+[mz_deflateEnd.pointer_dereference.15] line 305 dereference failure: deallocated dynamic object in pStream->zfree: SUCCESS
+[mz_deflateEnd.pointer_dereference.16] line 305 dereference failure: dead object in pStream->zfree: SUCCESS
+[mz_deflateEnd.pointer_dereference.17] line 305 dereference failure: pointer outside object bounds in pStream->zfree: SUCCESS
+[mz_deflateEnd.pointer_dereference.18] line 305 dereference failure: invalid integer address in pStream->zfree: SUCCESS
+[mz_deflateEnd.pointer_dereference.19] line 305 dereferenced function pointer must be miniz_def_free_func: SUCCESS
+[mz_deflateEnd.pointer_dereference.20] line 305 dereference failure: pointer NULL in pStream->opaque: SUCCESS
+[mz_deflateEnd.pointer_dereference.21] line 305 dereference failure: pointer invalid in pStream->opaque: SUCCESS
+[mz_deflateEnd.pointer_dereference.22] line 305 dereference failure: deallocated dynamic object in pStream->opaque: SUCCESS
+[mz_deflateEnd.pointer_dereference.23] line 305 dereference failure: dead object in pStream->opaque: SUCCESS
+[mz_deflateEnd.pointer_dereference.24] line 305 dereference failure: pointer outside object bounds in pStream->opaque: SUCCESS
+[mz_deflateEnd.pointer_dereference.25] line 305 dereference failure: invalid integer address in pStream->opaque: SUCCESS
+[mz_deflateEnd.pointer_dereference.26] line 305 dereference failure: pointer NULL in pStream->state: SUCCESS
+[mz_deflateEnd.pointer_dereference.27] line 305 dereference failure: pointer invalid in pStream->state: SUCCESS
+[mz_deflateEnd.pointer_dereference.28] line 305 dereference failure: deallocated dynamic object in pStream->state: SUCCESS
+[mz_deflateEnd.pointer_dereference.29] line 305 dereference failure: dead object in pStream->state: SUCCESS
+[mz_deflateEnd.pointer_dereference.30] line 305 dereference failure: pointer outside object bounds in pStream->state: SUCCESS
+[mz_deflateEnd.pointer_dereference.31] line 305 dereference failure: invalid integer address in pStream->state: SUCCESS
+[mz_deflateEnd.pointer_dereference.32] line 306 dereference failure: pointer NULL in pStream->state: SUCCESS
+[mz_deflateEnd.pointer_dereference.33] line 306 dereference failure: pointer invalid in pStream->state: SUCCESS
+[mz_deflateEnd.pointer_dereference.34] line 306 dereference failure: deallocated dynamic object in pStream->state: SUCCESS
+[mz_deflateEnd.pointer_dereference.35] line 306 dereference failure: dead object in pStream->state: SUCCESS
+[mz_deflateEnd.pointer_dereference.36] line 306 dereference failure: pointer outside object bounds in pStream->state: SUCCESS
+[mz_deflateEnd.pointer_dereference.37] line 306 dereference failure: invalid integer address in pStream->state: SUCCESS
+
+../../miniz.c function mz_deflateInit2
+[mz_deflateInit2.overflow.1] line 203 arithmetic overflow on signed unary minus in -window_bits: SUCCESS
+[mz_deflateInit2.pointer_dereference.1] line 206 dereference failure: pointer NULL in pStream->data_type: SUCCESS
+[mz_deflateInit2.pointer_dereference.2] line 206 dereference failure: pointer invalid in pStream->data_type: SUCCESS
+[mz_deflateInit2.pointer_dereference.3] line 206 dereference failure: deallocated dynamic object in pStream->data_type: SUCCESS
+[mz_deflateInit2.pointer_dereference.4] line 206 dereference failure: dead object in pStream->data_type: SUCCESS
+[mz_deflateInit2.pointer_dereference.5] line 206 dereference failure: pointer outside object bounds in pStream->data_type: SUCCESS
+[mz_deflateInit2.pointer_dereference.6] line 206 dereference failure: invalid integer address in pStream->data_type: SUCCESS
+[mz_deflateInit2.pointer_dereference.7] line 207 dereference failure: pointer NULL in pStream->adler: SUCCESS
+[mz_deflateInit2.pointer_dereference.8] line 207 dereference failure: pointer invalid in pStream->adler: SUCCESS
+[mz_deflateInit2.pointer_dereference.9] line 207 dereference failure: deallocated dynamic object in pStream->adler: SUCCESS
+[mz_deflateInit2.pointer_dereference.10] line 207 dereference failure: dead object in pStream->adler: SUCCESS
+[mz_deflateInit2.pointer_dereference.11] line 207 dereference failure: pointer outside object bounds in pStream->adler: SUCCESS
+[mz_deflateInit2.pointer_dereference.12] line 207 dereference failure: invalid integer address in pStream->adler: SUCCESS
+[mz_deflateInit2.pointer_dereference.13] line 208 dereference failure: pointer NULL in pStream->msg: SUCCESS
+[mz_deflateInit2.pointer_dereference.14] line 208 dereference failure: pointer invalid in pStream->msg: SUCCESS
+[mz_deflateInit2.pointer_dereference.15] line 208 dereference failure: deallocated dynamic object in pStream->msg: SUCCESS
+[mz_deflateInit2.pointer_dereference.16] line 208 dereference failure: dead object in pStream->msg: SUCCESS
+[mz_deflateInit2.pointer_dereference.17] line 208 dereference failure: pointer outside object bounds in pStream->msg: SUCCESS
+[mz_deflateInit2.pointer_dereference.18] line 208 dereference failure: invalid integer address in pStream->msg: SUCCESS
+[mz_deflateInit2.pointer_dereference.19] line 209 dereference failure: pointer NULL in pStream->reserved: SUCCESS
+[mz_deflateInit2.pointer_dereference.20] line 209 dereference failure: pointer invalid in pStream->reserved: SUCCESS
+[mz_deflateInit2.pointer_dereference.21] line 209 dereference failure: deallocated dynamic object in pStream->reserved: SUCCESS
+[mz_deflateInit2.pointer_dereference.22] line 209 dereference failure: dead object in pStream->reserved: SUCCESS
+[mz_deflateInit2.pointer_dereference.23] line 209 dereference failure: pointer outside object bounds in pStream->reserved: SUCCESS
+[mz_deflateInit2.pointer_dereference.24] line 209 dereference failure: invalid integer address in pStream->reserved: SUCCESS
+[mz_deflateInit2.pointer_dereference.25] line 210 dereference failure: pointer NULL in pStream->total_in: SUCCESS
+[mz_deflateInit2.pointer_dereference.26] line 210 dereference failure: pointer invalid in pStream->total_in: SUCCESS
+[mz_deflateInit2.pointer_dereference.27] line 210 dereference failure: deallocated dynamic object in pStream->total_in: SUCCESS
+[mz_deflateInit2.pointer_dereference.28] line 210 dereference failure: dead object in pStream->total_in: SUCCESS
+[mz_deflateInit2.pointer_dereference.29] line 210 dereference failure: pointer outside object bounds in pStream->total_in: SUCCESS
+[mz_deflateInit2.pointer_dereference.30] line 210 dereference failure: invalid integer address in pStream->total_in: SUCCESS
+[mz_deflateInit2.pointer_dereference.31] line 211 dereference failure: pointer NULL in pStream->total_out: SUCCESS
+[mz_deflateInit2.pointer_dereference.32] line 211 dereference failure: pointer invalid in pStream->total_out: SUCCESS
+[mz_deflateInit2.pointer_dereference.33] line 211 dereference failure: deallocated dynamic object in pStream->total_out: SUCCESS
+[mz_deflateInit2.pointer_dereference.34] line 211 dereference failure: dead object in pStream->total_out: SUCCESS
+[mz_deflateInit2.pointer_dereference.35] line 211 dereference failure: pointer outside object bounds in pStream->total_out: SUCCESS
+[mz_deflateInit2.pointer_dereference.36] line 211 dereference failure: invalid integer address in pStream->total_out: SUCCESS
+[mz_deflateInit2.pointer_dereference.37] line 212 dereference failure: pointer NULL in pStream->zalloc: SUCCESS
+[mz_deflateInit2.pointer_dereference.38] line 212 dereference failure: pointer invalid in pStream->zalloc: SUCCESS
+[mz_deflateInit2.pointer_dereference.39] line 212 dereference failure: deallocated dynamic object in pStream->zalloc: SUCCESS
+[mz_deflateInit2.pointer_dereference.40] line 212 dereference failure: dead object in pStream->zalloc: SUCCESS
+[mz_deflateInit2.pointer_dereference.41] line 212 dereference failure: pointer outside object bounds in pStream->zalloc: SUCCESS
+[mz_deflateInit2.pointer_dereference.42] line 212 dereference failure: invalid integer address in pStream->zalloc: SUCCESS
+[mz_deflateInit2.pointer_dereference.43] line 214 dereference failure: pointer NULL in pStream->zfree: SUCCESS
+[mz_deflateInit2.pointer_dereference.44] line 214 dereference failure: pointer invalid in pStream->zfree: SUCCESS
+[mz_deflateInit2.pointer_dereference.45] line 214 dereference failure: deallocated dynamic object in pStream->zfree: SUCCESS
+[mz_deflateInit2.pointer_dereference.46] line 214 dereference failure: dead object in pStream->zfree: SUCCESS
+[mz_deflateInit2.pointer_dereference.47] line 214 dereference failure: pointer outside object bounds in pStream->zfree: SUCCESS
+[mz_deflateInit2.pointer_dereference.48] line 214 dereference failure: invalid integer address in pStream->zfree: SUCCESS
+[mz_deflateInit2.pointer_dereference.49] line 217 dereference failure: pointer NULL in pStream->zalloc: SUCCESS
+[mz_deflateInit2.pointer_dereference.50] line 217 dereference failure: pointer invalid in pStream->zalloc: SUCCESS
+[mz_deflateInit2.pointer_dereference.51] line 217 dereference failure: deallocated dynamic object in pStream->zalloc: SUCCESS
+[mz_deflateInit2.pointer_dereference.52] line 217 dereference failure: dead object in pStream->zalloc: SUCCESS
+[mz_deflateInit2.pointer_dereference.53] line 217 dereference failure: pointer outside object bounds in pStream->zalloc: SUCCESS
+[mz_deflateInit2.pointer_dereference.54] line 217 dereference failure: invalid integer address in pStream->zalloc: SUCCESS
+[mz_deflateInit2.pointer_dereference.55] line 217 dereference failure: pointer NULL in pStream->zalloc: SUCCESS
+[mz_deflateInit2.pointer_dereference.56] line 217 dereference failure: pointer invalid in pStream->zalloc: SUCCESS
+[mz_deflateInit2.pointer_dereference.57] line 217 dereference failure: deallocated dynamic object in pStream->zalloc: SUCCESS
+[mz_deflateInit2.pointer_dereference.58] line 217 dereference failure: dead object in pStream->zalloc: SUCCESS
+[mz_deflateInit2.pointer_dereference.59] line 217 dereference failure: pointer outside object bounds in pStream->zalloc: SUCCESS
+[mz_deflateInit2.pointer_dereference.60] line 217 dereference failure: invalid integer address in pStream->zalloc: SUCCESS
+[mz_deflateInit2.pointer_dereference.61] line 217 dereferenced function pointer must be miniz_def_alloc_func: SUCCESS
+[mz_deflateInit2.pointer_dereference.62] line 217 dereference failure: pointer NULL in pStream->opaque: SUCCESS
+[mz_deflateInit2.pointer_dereference.63] line 217 dereference failure: pointer invalid in pStream->opaque: SUCCESS
+[mz_deflateInit2.pointer_dereference.64] line 217 dereference failure: deallocated dynamic object in pStream->opaque: SUCCESS
+[mz_deflateInit2.pointer_dereference.65] line 217 dereference failure: dead object in pStream->opaque: SUCCESS
+[mz_deflateInit2.pointer_dereference.66] line 217 dereference failure: pointer outside object bounds in pStream->opaque: SUCCESS
+[mz_deflateInit2.pointer_dereference.67] line 217 dereference failure: invalid integer address in pStream->opaque: SUCCESS
+[mz_deflateInit2.pointer_dereference.68] line 221 dereference failure: pointer NULL in pStream->state: SUCCESS
+[mz_deflateInit2.pointer_dereference.69] line 221 dereference failure: pointer invalid in pStream->state: SUCCESS
+[mz_deflateInit2.pointer_dereference.70] line 221 dereference failure: deallocated dynamic object in pStream->state: SUCCESS
+[mz_deflateInit2.pointer_dereference.71] line 221 dereference failure: dead object in pStream->state: SUCCESS
+[mz_deflateInit2.pointer_dereference.72] line 221 dereference failure: pointer outside object bounds in pStream->state: SUCCESS
+[mz_deflateInit2.pointer_dereference.73] line 221 dereference failure: invalid integer address in pStream->state: SUCCESS
+
+../../miniz.c function mz_deflateReset
+[mz_deflateReset.pointer_dereference.1] line 234 dereference failure: pointer NULL in pStream->state: SUCCESS
+[mz_deflateReset.pointer_dereference.2] line 234 dereference failure: pointer invalid in pStream->state: SUCCESS
+[mz_deflateReset.pointer_dereference.3] line 234 dereference failure: deallocated dynamic object in pStream->state: SUCCESS
+[mz_deflateReset.pointer_dereference.4] line 234 dereference failure: dead object in pStream->state: SUCCESS
+[mz_deflateReset.pointer_dereference.5] line 234 dereference failure: pointer outside object bounds in pStream->state: SUCCESS
+[mz_deflateReset.pointer_dereference.6] line 234 dereference failure: invalid integer address in pStream->state: SUCCESS
+[mz_deflateReset.pointer_dereference.7] line 234 dereference failure: pointer NULL in pStream->zalloc: SUCCESS
+[mz_deflateReset.pointer_dereference.8] line 234 dereference failure: pointer invalid in pStream->zalloc: SUCCESS
+[mz_deflateReset.pointer_dereference.9] line 234 dereference failure: deallocated dynamic object in pStream->zalloc: SUCCESS
+[mz_deflateReset.pointer_dereference.10] line 234 dereference failure: dead object in pStream->zalloc: SUCCESS
+[mz_deflateReset.pointer_dereference.11] line 234 dereference failure: pointer outside object bounds in pStream->zalloc: SUCCESS
+[mz_deflateReset.pointer_dereference.12] line 234 dereference failure: invalid integer address in pStream->zalloc: SUCCESS
+[mz_deflateReset.pointer_dereference.13] line 234 dereference failure: pointer NULL in pStream->zfree: SUCCESS
+[mz_deflateReset.pointer_dereference.14] line 234 dereference failure: pointer invalid in pStream->zfree: SUCCESS
+[mz_deflateReset.pointer_dereference.15] line 234 dereference failure: deallocated dynamic object in pStream->zfree: SUCCESS
+[mz_deflateReset.pointer_dereference.16] line 234 dereference failure: dead object in pStream->zfree: SUCCESS
+[mz_deflateReset.pointer_dereference.17] line 234 dereference failure: pointer outside object bounds in pStream->zfree: SUCCESS
+[mz_deflateReset.pointer_dereference.18] line 234 dereference failure: invalid integer address in pStream->zfree: SUCCESS
+[mz_deflateReset.pointer_dereference.19] line 236 dereference failure: pointer NULL in pStream->total_out: SUCCESS
+[mz_deflateReset.pointer_dereference.20] line 236 dereference failure: pointer invalid in pStream->total_out: SUCCESS
+[mz_deflateReset.pointer_dereference.21] line 236 dereference failure: deallocated dynamic object in pStream->total_out: SUCCESS
+[mz_deflateReset.pointer_dereference.22] line 236 dereference failure: dead object in pStream->total_out: SUCCESS
+[mz_deflateReset.pointer_dereference.23] line 236 dereference failure: pointer outside object bounds in pStream->total_out: SUCCESS
+[mz_deflateReset.pointer_dereference.24] line 236 dereference failure: invalid integer address in pStream->total_out: SUCCESS
+[mz_deflateReset.pointer_dereference.25] line 236 dereference failure: pointer NULL in pStream->total_in: SUCCESS
+[mz_deflateReset.pointer_dereference.26] line 236 dereference failure: pointer invalid in pStream->total_in: SUCCESS
+[mz_deflateReset.pointer_dereference.27] line 236 dereference failure: deallocated dynamic object in pStream->total_in: SUCCESS
+[mz_deflateReset.pointer_dereference.28] line 236 dereference failure: dead object in pStream->total_in: SUCCESS
+[mz_deflateReset.pointer_dereference.29] line 236 dereference failure: pointer outside object bounds in pStream->total_in: SUCCESS
+[mz_deflateReset.pointer_dereference.30] line 236 dereference failure: invalid integer address in pStream->total_in: SUCCESS
+[mz_deflateReset.pointer_dereference.31] line 237 dereference failure: pointer NULL in pStream->state: SUCCESS
+[mz_deflateReset.pointer_dereference.32] line 237 dereference failure: pointer invalid in pStream->state: SUCCESS
+[mz_deflateReset.pointer_dereference.33] line 237 dereference failure: deallocated dynamic object in pStream->state: SUCCESS
+[mz_deflateReset.pointer_dereference.34] line 237 dereference failure: dead object in pStream->state: SUCCESS
+[mz_deflateReset.pointer_dereference.35] line 237 dereference failure: pointer outside object bounds in pStream->state: SUCCESS
+[mz_deflateReset.pointer_dereference.36] line 237 dereference failure: invalid integer address in pStream->state: SUCCESS
+[mz_deflateReset.pointer_dereference.37] line 237 dereference failure: pointer NULL in ((tdefl_compressor *)pStream->state)->m_flags: SUCCESS
+[mz_deflateReset.pointer_dereference.38] line 237 dereference failure: pointer invalid in ((tdefl_compressor *)pStream->state)->m_flags: SUCCESS
+[mz_deflateReset.pointer_dereference.39] line 237 dereference failure: deallocated dynamic object in ((tdefl_compressor *)pStream->state)->m_flags: SUCCESS
+[mz_deflateReset.pointer_dereference.40] line 237 dereference failure: dead object in ((tdefl_compressor *)pStream->state)->m_flags: SUCCESS
+[mz_deflateReset.pointer_dereference.41] line 237 dereference failure: pointer outside object bounds in ((tdefl_compressor *)pStream->state)->m_flags: SUCCESS
+[mz_deflateReset.pointer_dereference.42] line 237 dereference failure: invalid integer address in ((tdefl_compressor *)pStream->state)->m_flags: SUCCESS
+
+../../miniz.c function mz_error
+[mz_error.array_bounds.1] line 610 array 's_error_descs' upper bound in s_error_descs[(signed long int)i]: SUCCESS
+
+../../miniz.c function mz_inflate
+[mz_inflate.pointer_dereference.1] line 445 dereference failure: pointer NULL in pStream->state: SUCCESS
+[mz_inflate.pointer_dereference.2] line 445 dereference failure: pointer invalid in pStream->state: SUCCESS
+[mz_inflate.pointer_dereference.3] line 445 dereference failure: deallocated dynamic object in pStream->state: SUCCESS
+[mz_inflate.pointer_dereference.4] line 445 dereference failure: dead object in pStream->state: SUCCESS
+[mz_inflate.pointer_dereference.5] line 445 dereference failure: pointer outside object bounds in pStream->state: SUCCESS
+[mz_inflate.pointer_dereference.6] line 445 dereference failure: invalid integer address in pStream->state: SUCCESS
+[mz_inflate.pointer_dereference.7] line 452 dereference failure: pointer NULL in pStream->state: SUCCESS
+[mz_inflate.pointer_dereference.8] line 452 dereference failure: pointer invalid in pStream->state: SUCCESS
+[mz_inflate.pointer_dereference.9] line 452 dereference failure: deallocated dynamic object in pStream->state: SUCCESS
+[mz_inflate.pointer_dereference.10] line 452 dereference failure: dead object in pStream->state: SUCCESS
+[mz_inflate.pointer_dereference.11] line 452 dereference failure: pointer outside object bounds in pStream->state: SUCCESS
+[mz_inflate.pointer_dereference.12] line 452 dereference failure: invalid integer address in pStream->state: SUCCESS
+[mz_inflate.pointer_dereference.13] line 453 dereference failure: pointer NULL in pState->m_window_bits: SUCCESS
+[mz_inflate.pointer_dereference.14] line 453 dereference failure: pointer invalid in pState->m_window_bits: SUCCESS
+[mz_inflate.pointer_dereference.15] line 453 dereference failure: deallocated dynamic object in pState->m_window_bits: SUCCESS
+[mz_inflate.pointer_dereference.16] line 453 dereference failure: dead object in pState->m_window_bits: SUCCESS
+[mz_inflate.pointer_dereference.17] line 453 dereference failure: pointer outside object bounds in pState->m_window_bits: SUCCESS
+[mz_inflate.pointer_dereference.18] line 453 dereference failure: invalid integer address in pState->m_window_bits: SUCCESS
+[mz_inflate.pointer_dereference.19] line 455 dereference failure: pointer NULL in pStream->avail_in: SUCCESS
+[mz_inflate.pointer_dereference.20] line 455 dereference failure: pointer invalid in pStream->avail_in: SUCCESS
+[mz_inflate.pointer_dereference.21] line 455 dereference failure: deallocated dynamic object in pStream->avail_in: SUCCESS
+[mz_inflate.pointer_dereference.22] line 455 dereference failure: dead object in pStream->avail_in: SUCCESS
+[mz_inflate.pointer_dereference.23] line 455 dereference failure: pointer outside object bounds in pStream->avail_in: SUCCESS
+[mz_inflate.pointer_dereference.24] line 455 dereference failure: invalid integer address in pStream->avail_in: SUCCESS
+[mz_inflate.pointer_dereference.25] line 457 dereference failure: pointer NULL in pState->m_first_call: SUCCESS
+[mz_inflate.pointer_dereference.26] line 457 dereference failure: pointer invalid in pState->m_first_call: SUCCESS
+[mz_inflate.pointer_dereference.27] line 457 dereference failure: deallocated dynamic object in pState->m_first_call: SUCCESS
+[mz_inflate.pointer_dereference.28] line 457 dereference failure: dead object in pState->m_first_call: SUCCESS
+[mz_inflate.pointer_dereference.29] line 457 dereference failure: pointer outside object bounds in pState->m_first_call: SUCCESS
+[mz_inflate.pointer_dereference.30] line 457 dereference failure: invalid integer address in pState->m_first_call: SUCCESS
+[mz_inflate.pointer_dereference.31] line 459 dereference failure: pointer NULL in pState->m_last_status: SUCCESS
+[mz_inflate.pointer_dereference.32] line 459 dereference failure: pointer invalid in pState->m_last_status: SUCCESS
+[mz_inflate.pointer_dereference.33] line 459 dereference failure: deallocated dynamic object in pState->m_last_status: SUCCESS
+[mz_inflate.pointer_dereference.34] line 459 dereference failure: dead object in pState->m_last_status: SUCCESS
+[mz_inflate.pointer_dereference.35] line 459 dereference failure: pointer outside object bounds in pState->m_last_status: SUCCESS
+[mz_inflate.pointer_dereference.36] line 459 dereference failure: invalid integer address in pState->m_last_status: SUCCESS
+[mz_inflate.pointer_dereference.37] line 462 dereference failure: pointer NULL in pState->m_has_flushed: SUCCESS
+[mz_inflate.pointer_dereference.38] line 462 dereference failure: pointer invalid in pState->m_has_flushed: SUCCESS
+[mz_inflate.pointer_dereference.39] line 462 dereference failure: deallocated dynamic object in pState->m_has_flushed: SUCCESS
+[mz_inflate.pointer_dereference.40] line 462 dereference failure: dead object in pState->m_has_flushed: SUCCESS
+[mz_inflate.pointer_dereference.41] line 462 dereference failure: pointer outside object bounds in pState->m_has_flushed: SUCCESS
+[mz_inflate.pointer_dereference.42] line 462 dereference failure: invalid integer address in pState->m_has_flushed: SUCCESS
+[mz_inflate.pointer_dereference.43] line 464 dereference failure: pointer NULL in pState->m_has_flushed: SUCCESS
+[mz_inflate.pointer_dereference.44] line 464 dereference failure: pointer invalid in pState->m_has_flushed: SUCCESS
+[mz_inflate.pointer_dereference.45] line 464 dereference failure: deallocated dynamic object in pState->m_has_flushed: SUCCESS
+[mz_inflate.pointer_dereference.46] line 464 dereference failure: dead object in pState->m_has_flushed: SUCCESS
+[mz_inflate.pointer_dereference.47] line 464 dereference failure: pointer outside object bounds in pState->m_has_flushed: SUCCESS
+[mz_inflate.pointer_dereference.48] line 464 dereference failure: invalid integer address in pState->m_has_flushed: SUCCESS
+[mz_inflate.pointer_dereference.49] line 470 dereference failure: pointer NULL in pStream->avail_in: SUCCESS
+[mz_inflate.pointer_dereference.50] line 470 dereference failure: pointer invalid in pStream->avail_in: SUCCESS
+[mz_inflate.pointer_dereference.51] line 470 dereference failure: deallocated dynamic object in pStream->avail_in: SUCCESS
+[mz_inflate.pointer_dereference.52] line 470 dereference failure: dead object in pStream->avail_in: SUCCESS
+[mz_inflate.pointer_dereference.53] line 470 dereference failure: pointer outside object bounds in pStream->avail_in: SUCCESS
+[mz_inflate.pointer_dereference.54] line 470 dereference failure: invalid integer address in pStream->avail_in: SUCCESS
+[mz_inflate.pointer_dereference.55] line 471 dereference failure: pointer NULL in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.56] line 471 dereference failure: pointer invalid in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.57] line 471 dereference failure: deallocated dynamic object in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.58] line 471 dereference failure: dead object in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.59] line 471 dereference failure: pointer outside object bounds in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.60] line 471 dereference failure: invalid integer address in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.61] line 472 dereference failure: pointer NULL in pStream->next_in: SUCCESS
+[mz_inflate.pointer_dereference.62] line 472 dereference failure: pointer invalid in pStream->next_in: SUCCESS
+[mz_inflate.pointer_dereference.63] line 472 dereference failure: deallocated dynamic object in pStream->next_in: SUCCESS
+[mz_inflate.pointer_dereference.64] line 472 dereference failure: dead object in pStream->next_in: SUCCESS
+[mz_inflate.pointer_dereference.65] line 472 dereference failure: pointer outside object bounds in pStream->next_in: SUCCESS
+[mz_inflate.pointer_dereference.66] line 472 dereference failure: invalid integer address in pStream->next_in: SUCCESS
+[mz_inflate.pointer_dereference.67] line 472 dereference failure: pointer NULL in pStream->next_out: SUCCESS
+[mz_inflate.pointer_dereference.68] line 472 dereference failure: pointer invalid in pStream->next_out: SUCCESS
+[mz_inflate.pointer_dereference.69] line 472 dereference failure: deallocated dynamic object in pStream->next_out: SUCCESS
+[mz_inflate.pointer_dereference.70] line 472 dereference failure: dead object in pStream->next_out: SUCCESS
+[mz_inflate.pointer_dereference.71] line 472 dereference failure: pointer outside object bounds in pStream->next_out: SUCCESS
+[mz_inflate.pointer_dereference.72] line 472 dereference failure: invalid integer address in pStream->next_out: SUCCESS
+[mz_inflate.pointer_dereference.73] line 473 dereference failure: pointer NULL in pState->m_last_status: SUCCESS
+[mz_inflate.pointer_dereference.74] line 473 dereference failure: pointer invalid in pState->m_last_status: SUCCESS
+[mz_inflate.pointer_dereference.75] line 473 dereference failure: deallocated dynamic object in pState->m_last_status: SUCCESS
+[mz_inflate.pointer_dereference.76] line 473 dereference failure: dead object in pState->m_last_status: SUCCESS
+[mz_inflate.pointer_dereference.77] line 473 dereference failure: pointer outside object bounds in pState->m_last_status: SUCCESS
+[mz_inflate.pointer_dereference.78] line 473 dereference failure: invalid integer address in pState->m_last_status: SUCCESS
+[mz_inflate.pointer_dereference.79] line 474 dereference failure: pointer NULL in pStream->next_in: SUCCESS
+[mz_inflate.pointer_dereference.80] line 474 dereference failure: pointer invalid in pStream->next_in: SUCCESS
+[mz_inflate.pointer_dereference.81] line 474 dereference failure: deallocated dynamic object in pStream->next_in: SUCCESS
+[mz_inflate.pointer_dereference.82] line 474 dereference failure: dead object in pStream->next_in: SUCCESS
+[mz_inflate.pointer_dereference.83] line 474 dereference failure: pointer outside object bounds in pStream->next_in: SUCCESS
+[mz_inflate.pointer_dereference.84] line 474 dereference failure: invalid integer address in pStream->next_in: SUCCESS
+[mz_inflate.pointer_dereference.85] line 475 dereference failure: pointer NULL in pStream->avail_in: SUCCESS
+[mz_inflate.pointer_dereference.86] line 475 dereference failure: pointer invalid in pStream->avail_in: SUCCESS
+[mz_inflate.pointer_dereference.87] line 475 dereference failure: deallocated dynamic object in pStream->avail_in: SUCCESS
+[mz_inflate.pointer_dereference.88] line 475 dereference failure: dead object in pStream->avail_in: SUCCESS
+[mz_inflate.pointer_dereference.89] line 475 dereference failure: pointer outside object bounds in pStream->avail_in: SUCCESS
+[mz_inflate.pointer_dereference.90] line 475 dereference failure: invalid integer address in pStream->avail_in: SUCCESS
+[mz_inflate.pointer_dereference.91] line 476 dereference failure: pointer NULL in pStream->total_in: SUCCESS
+[mz_inflate.pointer_dereference.92] line 476 dereference failure: pointer invalid in pStream->total_in: SUCCESS
+[mz_inflate.pointer_dereference.93] line 476 dereference failure: deallocated dynamic object in pStream->total_in: SUCCESS
+[mz_inflate.pointer_dereference.94] line 476 dereference failure: dead object in pStream->total_in: SUCCESS
+[mz_inflate.pointer_dereference.95] line 476 dereference failure: pointer outside object bounds in pStream->total_in: SUCCESS
+[mz_inflate.pointer_dereference.96] line 476 dereference failure: invalid integer address in pStream->total_in: SUCCESS
+[mz_inflate.pointer_dereference.97] line 477 dereference failure: pointer NULL in pStream->adler: SUCCESS
+[mz_inflate.pointer_dereference.98] line 477 dereference failure: pointer invalid in pStream->adler: SUCCESS
+[mz_inflate.pointer_dereference.99] line 477 dereference failure: deallocated dynamic object in pStream->adler: SUCCESS
+[mz_inflate.pointer_dereference.100] line 477 dereference failure: dead object in pStream->adler: SUCCESS
+[mz_inflate.pointer_dereference.101] line 477 dereference failure: pointer outside object bounds in pStream->adler: SUCCESS
+[mz_inflate.pointer_dereference.102] line 477 dereference failure: invalid integer address in pStream->adler: SUCCESS
+[mz_inflate.pointer_dereference.103] line 477 dereference failure: pointer NULL in (&pState->m_decomp)->m_check_adler32: SUCCESS
+[mz_inflate.pointer_dereference.104] line 477 dereference failure: deallocated dynamic object in (&pState->m_decomp)->m_check_adler32: SUCCESS
+[mz_inflate.pointer_dereference.105] line 477 dereference failure: dead object in (&pState->m_decomp)->m_check_adler32: SUCCESS
+[mz_inflate.pointer_dereference.106] line 477 dereference failure: pointer outside object bounds in (&pState->m_decomp)->m_check_adler32: SUCCESS
+[mz_inflate.pointer_dereference.107] line 477 dereference failure: invalid integer address in (&pState->m_decomp)->m_check_adler32: SUCCESS
+[mz_inflate.pointer_dereference.108] line 478 dereference failure: pointer NULL in pStream->next_out: SUCCESS
+[mz_inflate.pointer_dereference.109] line 478 dereference failure: pointer invalid in pStream->next_out: SUCCESS
+[mz_inflate.pointer_dereference.110] line 478 dereference failure: deallocated dynamic object in pStream->next_out: SUCCESS
+[mz_inflate.pointer_dereference.111] line 478 dereference failure: dead object in pStream->next_out: SUCCESS
+[mz_inflate.pointer_dereference.112] line 478 dereference failure: pointer outside object bounds in pStream->next_out: SUCCESS
+[mz_inflate.pointer_dereference.113] line 478 dereference failure: invalid integer address in pStream->next_out: SUCCESS
+[mz_inflate.pointer_dereference.114] line 479 dereference failure: pointer NULL in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.115] line 479 dereference failure: pointer invalid in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.116] line 479 dereference failure: deallocated dynamic object in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.117] line 479 dereference failure: dead object in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.118] line 479 dereference failure: pointer outside object bounds in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.119] line 479 dereference failure: invalid integer address in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.120] line 480 dereference failure: pointer NULL in pStream->total_out: SUCCESS
+[mz_inflate.pointer_dereference.121] line 480 dereference failure: pointer invalid in pStream->total_out: SUCCESS
+[mz_inflate.pointer_dereference.122] line 480 dereference failure: deallocated dynamic object in pStream->total_out: SUCCESS
+[mz_inflate.pointer_dereference.123] line 480 dereference failure: dead object in pStream->total_out: SUCCESS
+[mz_inflate.pointer_dereference.124] line 480 dereference failure: pointer outside object bounds in pStream->total_out: SUCCESS
+[mz_inflate.pointer_dereference.125] line 480 dereference failure: invalid integer address in pStream->total_out: SUCCESS
+[mz_inflate.pointer_dereference.126] line 486 dereference failure: pointer NULL in pState->m_last_status: SUCCESS
+[mz_inflate.pointer_dereference.127] line 486 dereference failure: pointer invalid in pState->m_last_status: SUCCESS
+[mz_inflate.pointer_dereference.128] line 486 dereference failure: deallocated dynamic object in pState->m_last_status: SUCCESS
+[mz_inflate.pointer_dereference.129] line 486 dereference failure: dead object in pState->m_last_status: SUCCESS
+[mz_inflate.pointer_dereference.130] line 486 dereference failure: pointer outside object bounds in pState->m_last_status: SUCCESS
+[mz_inflate.pointer_dereference.131] line 486 dereference failure: invalid integer address in pState->m_last_status: SUCCESS
+[mz_inflate.pointer_dereference.132] line 495 dereference failure: pointer NULL in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.133] line 495 dereference failure: pointer invalid in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.134] line 495 dereference failure: deallocated dynamic object in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.135] line 495 dereference failure: dead object in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.136] line 495 dereference failure: pointer outside object bounds in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.137] line 495 dereference failure: invalid integer address in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.138] line 497 dereference failure: pointer NULL in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.139] line 497 dereference failure: pointer invalid in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.140] line 497 dereference failure: deallocated dynamic object in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.141] line 497 dereference failure: dead object in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.142] line 497 dereference failure: pointer outside object bounds in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.143] line 497 dereference failure: invalid integer address in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.144] line 497 dereference failure: pointer NULL in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.145] line 497 dereference failure: pointer invalid in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.146] line 497 dereference failure: deallocated dynamic object in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.147] line 497 dereference failure: dead object in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.148] line 497 dereference failure: pointer outside object bounds in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.149] line 497 dereference failure: invalid integer address in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.150] line 497 dereference failure: pointer NULL in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.151] line 497 dereference failure: pointer invalid in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.152] line 497 dereference failure: deallocated dynamic object in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.153] line 497 dereference failure: dead object in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.154] line 497 dereference failure: pointer outside object bounds in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.155] line 497 dereference failure: invalid integer address in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.156] line 498 dereference failure: pointer NULL in pStream->next_out: SUCCESS
+[mz_inflate.pointer_dereference.157] line 498 dereference failure: pointer invalid in pStream->next_out: SUCCESS
+[mz_inflate.pointer_dereference.158] line 498 dereference failure: deallocated dynamic object in pStream->next_out: SUCCESS
+[mz_inflate.pointer_dereference.159] line 498 dereference failure: dead object in pStream->next_out: SUCCESS
+[mz_inflate.pointer_dereference.160] line 498 dereference failure: pointer outside object bounds in pStream->next_out: SUCCESS
+[mz_inflate.pointer_dereference.161] line 498 dereference failure: invalid integer address in pStream->next_out: SUCCESS
+[mz_inflate.pointer_dereference.162] line 498 dereference failure: pointer NULL in pState->m_dict_ofs: SUCCESS
+[mz_inflate.pointer_dereference.163] line 498 dereference failure: pointer invalid in pState->m_dict_ofs: SUCCESS
+[mz_inflate.pointer_dereference.164] line 498 dereference failure: deallocated dynamic object in pState->m_dict_ofs: SUCCESS
+[mz_inflate.pointer_dereference.165] line 498 dereference failure: dead object in pState->m_dict_ofs: SUCCESS
+[mz_inflate.pointer_dereference.166] line 498 dereference failure: pointer outside object bounds in pState->m_dict_ofs: SUCCESS
+[mz_inflate.pointer_dereference.167] line 498 dereference failure: invalid integer address in pState->m_dict_ofs: SUCCESS
+[mz_inflate.pointer_dereference.168] line 499 dereference failure: pointer NULL in pStream->next_out: SUCCESS
+[mz_inflate.pointer_dereference.169] line 499 dereference failure: pointer invalid in pStream->next_out: SUCCESS
+[mz_inflate.pointer_dereference.170] line 499 dereference failure: deallocated dynamic object in pStream->next_out: SUCCESS
+[mz_inflate.pointer_dereference.171] line 499 dereference failure: dead object in pStream->next_out: SUCCESS
+[mz_inflate.pointer_dereference.172] line 499 dereference failure: pointer outside object bounds in pStream->next_out: SUCCESS
+[mz_inflate.pointer_dereference.173] line 499 dereference failure: invalid integer address in pStream->next_out: SUCCESS
+[mz_inflate.pointer_dereference.174] line 500 dereference failure: pointer NULL in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.175] line 500 dereference failure: pointer invalid in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.176] line 500 dereference failure: deallocated dynamic object in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.177] line 500 dereference failure: dead object in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.178] line 500 dereference failure: pointer outside object bounds in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.179] line 500 dereference failure: invalid integer address in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.180] line 501 dereference failure: pointer NULL in pStream->total_out: SUCCESS
+[mz_inflate.pointer_dereference.181] line 501 dereference failure: pointer invalid in pStream->total_out: SUCCESS
+[mz_inflate.pointer_dereference.182] line 501 dereference failure: deallocated dynamic object in pStream->total_out: SUCCESS
+[mz_inflate.pointer_dereference.183] line 501 dereference failure: dead object in pStream->total_out: SUCCESS
+[mz_inflate.pointer_dereference.184] line 501 dereference failure: pointer outside object bounds in pStream->total_out: SUCCESS
+[mz_inflate.pointer_dereference.185] line 501 dereference failure: invalid integer address in pStream->total_out: SUCCESS
+[mz_inflate.pointer_dereference.186] line 502 dereference failure: pointer NULL in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.187] line 502 dereference failure: pointer invalid in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.188] line 502 dereference failure: deallocated dynamic object in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.189] line 502 dereference failure: dead object in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.190] line 502 dereference failure: pointer outside object bounds in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.191] line 502 dereference failure: invalid integer address in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.192] line 503 dereference failure: pointer NULL in pState->m_dict_ofs: SUCCESS
+[mz_inflate.pointer_dereference.193] line 503 dereference failure: pointer invalid in pState->m_dict_ofs: SUCCESS
+[mz_inflate.pointer_dereference.194] line 503 dereference failure: deallocated dynamic object in pState->m_dict_ofs: SUCCESS
+[mz_inflate.pointer_dereference.195] line 503 dereference failure: dead object in pState->m_dict_ofs: SUCCESS
+[mz_inflate.pointer_dereference.196] line 503 dereference failure: pointer outside object bounds in pState->m_dict_ofs: SUCCESS
+[mz_inflate.pointer_dereference.197] line 503 dereference failure: invalid integer address in pState->m_dict_ofs: SUCCESS
+[mz_inflate.pointer_dereference.198] line 504 dereference failure: pointer NULL in pState->m_last_status: SUCCESS
+[mz_inflate.pointer_dereference.199] line 504 dereference failure: pointer invalid in pState->m_last_status: SUCCESS
+[mz_inflate.pointer_dereference.200] line 504 dereference failure: deallocated dynamic object in pState->m_last_status: SUCCESS
+[mz_inflate.pointer_dereference.201] line 504 dereference failure: dead object in pState->m_last_status: SUCCESS
+[mz_inflate.pointer_dereference.202] line 504 dereference failure: pointer outside object bounds in pState->m_last_status: SUCCESS
+[mz_inflate.pointer_dereference.203] line 504 dereference failure: invalid integer address in pState->m_last_status: SUCCESS
+[mz_inflate.pointer_dereference.204] line 504 dereference failure: pointer NULL in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.205] line 504 dereference failure: pointer invalid in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.206] line 504 dereference failure: deallocated dynamic object in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.207] line 504 dereference failure: dead object in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.208] line 504 dereference failure: pointer outside object bounds in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.209] line 504 dereference failure: invalid integer address in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.210] line 509 dereference failure: pointer NULL in pStream->avail_in: SUCCESS
+[mz_inflate.pointer_dereference.211] line 509 dereference failure: pointer invalid in pStream->avail_in: SUCCESS
+[mz_inflate.pointer_dereference.212] line 509 dereference failure: deallocated dynamic object in pStream->avail_in: SUCCESS
+[mz_inflate.pointer_dereference.213] line 509 dereference failure: dead object in pStream->avail_in: SUCCESS
+[mz_inflate.pointer_dereference.214] line 509 dereference failure: pointer outside object bounds in pStream->avail_in: SUCCESS
+[mz_inflate.pointer_dereference.215] line 509 dereference failure: invalid integer address in pStream->avail_in: SUCCESS
+[mz_inflate.pointer_dereference.216] line 510 dereference failure: pointer NULL in pState->m_dict_ofs: SUCCESS
+[mz_inflate.pointer_dereference.217] line 510 dereference failure: pointer invalid in pState->m_dict_ofs: SUCCESS
+[mz_inflate.pointer_dereference.218] line 510 dereference failure: deallocated dynamic object in pState->m_dict_ofs: SUCCESS
+[mz_inflate.pointer_dereference.219] line 510 dereference failure: dead object in pState->m_dict_ofs: SUCCESS
+[mz_inflate.pointer_dereference.220] line 510 dereference failure: pointer outside object bounds in pState->m_dict_ofs: SUCCESS
+[mz_inflate.pointer_dereference.221] line 510 dereference failure: invalid integer address in pState->m_dict_ofs: SUCCESS
+[mz_inflate.pointer_dereference.222] line 512 dereference failure: pointer NULL in pStream->next_in: SUCCESS
+[mz_inflate.pointer_dereference.223] line 512 dereference failure: pointer invalid in pStream->next_in: SUCCESS
+[mz_inflate.pointer_dereference.224] line 512 dereference failure: deallocated dynamic object in pStream->next_in: SUCCESS
+[mz_inflate.pointer_dereference.225] line 512 dereference failure: dead object in pStream->next_in: SUCCESS
+[mz_inflate.pointer_dereference.226] line 512 dereference failure: pointer outside object bounds in pStream->next_in: SUCCESS
+[mz_inflate.pointer_dereference.227] line 512 dereference failure: invalid integer address in pStream->next_in: SUCCESS
+[mz_inflate.pointer_dereference.228] line 513 dereference failure: pointer NULL in pState->m_last_status: SUCCESS
+[mz_inflate.pointer_dereference.229] line 513 dereference failure: pointer invalid in pState->m_last_status: SUCCESS
+[mz_inflate.pointer_dereference.230] line 513 dereference failure: deallocated dynamic object in pState->m_last_status: SUCCESS
+[mz_inflate.pointer_dereference.231] line 513 dereference failure: dead object in pState->m_last_status: SUCCESS
+[mz_inflate.pointer_dereference.232] line 513 dereference failure: pointer outside object bounds in pState->m_last_status: SUCCESS
+[mz_inflate.pointer_dereference.233] line 513 dereference failure: invalid integer address in pState->m_last_status: SUCCESS
+[mz_inflate.pointer_dereference.234] line 515 dereference failure: pointer NULL in pStream->next_in: SUCCESS
+[mz_inflate.pointer_dereference.235] line 515 dereference failure: pointer invalid in pStream->next_in: SUCCESS
+[mz_inflate.pointer_dereference.236] line 515 dereference failure: deallocated dynamic object in pStream->next_in: SUCCESS
+[mz_inflate.pointer_dereference.237] line 515 dereference failure: dead object in pStream->next_in: SUCCESS
+[mz_inflate.pointer_dereference.238] line 515 dereference failure: pointer outside object bounds in pStream->next_in: SUCCESS
+[mz_inflate.pointer_dereference.239] line 515 dereference failure: invalid integer address in pStream->next_in: SUCCESS
+[mz_inflate.pointer_dereference.240] line 516 dereference failure: pointer NULL in pStream->avail_in: SUCCESS
+[mz_inflate.pointer_dereference.241] line 516 dereference failure: pointer invalid in pStream->avail_in: SUCCESS
+[mz_inflate.pointer_dereference.242] line 516 dereference failure: deallocated dynamic object in pStream->avail_in: SUCCESS
+[mz_inflate.pointer_dereference.243] line 516 dereference failure: dead object in pStream->avail_in: SUCCESS
+[mz_inflate.pointer_dereference.244] line 516 dereference failure: pointer outside object bounds in pStream->avail_in: SUCCESS
+[mz_inflate.pointer_dereference.245] line 516 dereference failure: invalid integer address in pStream->avail_in: SUCCESS
+[mz_inflate.pointer_dereference.246] line 517 dereference failure: pointer NULL in pStream->total_in: SUCCESS
+[mz_inflate.pointer_dereference.247] line 517 dereference failure: pointer invalid in pStream->total_in: SUCCESS
+[mz_inflate.pointer_dereference.248] line 517 dereference failure: deallocated dynamic object in pStream->total_in: SUCCESS
+[mz_inflate.pointer_dereference.249] line 517 dereference failure: dead object in pStream->total_in: SUCCESS
+[mz_inflate.pointer_dereference.250] line 517 dereference failure: pointer outside object bounds in pStream->total_in: SUCCESS
+[mz_inflate.pointer_dereference.251] line 517 dereference failure: invalid integer address in pStream->total_in: SUCCESS
+[mz_inflate.pointer_dereference.252] line 518 dereference failure: pointer NULL in pStream->adler: SUCCESS
+[mz_inflate.pointer_dereference.253] line 518 dereference failure: pointer invalid in pStream->adler: SUCCESS
+[mz_inflate.pointer_dereference.254] line 518 dereference failure: deallocated dynamic object in pStream->adler: SUCCESS
+[mz_inflate.pointer_dereference.255] line 518 dereference failure: dead object in pStream->adler: SUCCESS
+[mz_inflate.pointer_dereference.256] line 518 dereference failure: pointer outside object bounds in pStream->adler: SUCCESS
+[mz_inflate.pointer_dereference.257] line 518 dereference failure: invalid integer address in pStream->adler: SUCCESS
+[mz_inflate.pointer_dereference.258] line 518 dereference failure: pointer NULL in (&pState->m_decomp)->m_check_adler32: SUCCESS
+[mz_inflate.pointer_dereference.259] line 518 dereference failure: deallocated dynamic object in (&pState->m_decomp)->m_check_adler32: SUCCESS
+[mz_inflate.pointer_dereference.260] line 518 dereference failure: dead object in (&pState->m_decomp)->m_check_adler32: SUCCESS
+[mz_inflate.pointer_dereference.261] line 518 dereference failure: pointer outside object bounds in (&pState->m_decomp)->m_check_adler32: SUCCESS
+[mz_inflate.pointer_dereference.262] line 518 dereference failure: invalid integer address in (&pState->m_decomp)->m_check_adler32: SUCCESS
+[mz_inflate.pointer_dereference.263] line 520 dereference failure: pointer NULL in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.264] line 520 dereference failure: pointer invalid in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.265] line 520 dereference failure: deallocated dynamic object in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.266] line 520 dereference failure: dead object in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.267] line 520 dereference failure: pointer outside object bounds in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.268] line 520 dereference failure: invalid integer address in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.269] line 522 dereference failure: pointer NULL in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.270] line 522 dereference failure: pointer invalid in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.271] line 522 dereference failure: deallocated dynamic object in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.272] line 522 dereference failure: dead object in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.273] line 522 dereference failure: pointer outside object bounds in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.274] line 522 dereference failure: invalid integer address in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.275] line 522 dereference failure: pointer NULL in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.276] line 522 dereference failure: pointer invalid in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.277] line 522 dereference failure: deallocated dynamic object in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.278] line 522 dereference failure: dead object in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.279] line 522 dereference failure: pointer outside object bounds in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.280] line 522 dereference failure: invalid integer address in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.281] line 522 dereference failure: pointer NULL in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.282] line 522 dereference failure: pointer invalid in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.283] line 522 dereference failure: deallocated dynamic object in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.284] line 522 dereference failure: dead object in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.285] line 522 dereference failure: pointer outside object bounds in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.286] line 522 dereference failure: invalid integer address in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.287] line 522 dereference failure: pointer NULL in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.288] line 522 dereference failure: pointer invalid in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.289] line 522 dereference failure: deallocated dynamic object in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.290] line 522 dereference failure: dead object in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.291] line 522 dereference failure: pointer outside object bounds in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.292] line 522 dereference failure: invalid integer address in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.293] line 523 dereference failure: pointer NULL in pStream->next_out: SUCCESS
+[mz_inflate.pointer_dereference.294] line 523 dereference failure: pointer invalid in pStream->next_out: SUCCESS
+[mz_inflate.pointer_dereference.295] line 523 dereference failure: deallocated dynamic object in pStream->next_out: SUCCESS
+[mz_inflate.pointer_dereference.296] line 523 dereference failure: dead object in pStream->next_out: SUCCESS
+[mz_inflate.pointer_dereference.297] line 523 dereference failure: pointer outside object bounds in pStream->next_out: SUCCESS
+[mz_inflate.pointer_dereference.298] line 523 dereference failure: invalid integer address in pStream->next_out: SUCCESS
+[mz_inflate.pointer_dereference.299] line 523 dereference failure: pointer NULL in pState->m_dict_ofs: SUCCESS
+[mz_inflate.pointer_dereference.300] line 523 dereference failure: pointer invalid in pState->m_dict_ofs: SUCCESS
+[mz_inflate.pointer_dereference.301] line 523 dereference failure: deallocated dynamic object in pState->m_dict_ofs: SUCCESS
+[mz_inflate.pointer_dereference.302] line 523 dereference failure: dead object in pState->m_dict_ofs: SUCCESS
+[mz_inflate.pointer_dereference.303] line 523 dereference failure: pointer outside object bounds in pState->m_dict_ofs: SUCCESS
+[mz_inflate.pointer_dereference.304] line 523 dereference failure: invalid integer address in pState->m_dict_ofs: SUCCESS
+[mz_inflate.pointer_dereference.305] line 524 dereference failure: pointer NULL in pStream->next_out: SUCCESS
+[mz_inflate.pointer_dereference.306] line 524 dereference failure: pointer invalid in pStream->next_out: SUCCESS
+[mz_inflate.pointer_dereference.307] line 524 dereference failure: deallocated dynamic object in pStream->next_out: SUCCESS
+[mz_inflate.pointer_dereference.308] line 524 dereference failure: dead object in pStream->next_out: SUCCESS
+[mz_inflate.pointer_dereference.309] line 524 dereference failure: pointer outside object bounds in pStream->next_out: SUCCESS
+[mz_inflate.pointer_dereference.310] line 524 dereference failure: invalid integer address in pStream->next_out: SUCCESS
+[mz_inflate.pointer_dereference.311] line 525 dereference failure: pointer NULL in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.312] line 525 dereference failure: pointer invalid in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.313] line 525 dereference failure: deallocated dynamic object in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.314] line 525 dereference failure: dead object in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.315] line 525 dereference failure: pointer outside object bounds in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.316] line 525 dereference failure: invalid integer address in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.317] line 526 dereference failure: pointer NULL in pStream->total_out: SUCCESS
+[mz_inflate.pointer_dereference.318] line 526 dereference failure: pointer invalid in pStream->total_out: SUCCESS
+[mz_inflate.pointer_dereference.319] line 526 dereference failure: deallocated dynamic object in pStream->total_out: SUCCESS
+[mz_inflate.pointer_dereference.320] line 526 dereference failure: dead object in pStream->total_out: SUCCESS
+[mz_inflate.pointer_dereference.321] line 526 dereference failure: pointer outside object bounds in pStream->total_out: SUCCESS
+[mz_inflate.pointer_dereference.322] line 526 dereference failure: invalid integer address in pStream->total_out: SUCCESS
+[mz_inflate.pointer_dereference.323] line 527 dereference failure: pointer NULL in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.324] line 527 dereference failure: pointer invalid in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.325] line 527 dereference failure: deallocated dynamic object in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.326] line 527 dereference failure: dead object in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.327] line 527 dereference failure: pointer outside object bounds in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.328] line 527 dereference failure: invalid integer address in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.329] line 528 dereference failure: pointer NULL in pState->m_dict_ofs: SUCCESS
+[mz_inflate.pointer_dereference.330] line 528 dereference failure: pointer invalid in pState->m_dict_ofs: SUCCESS
+[mz_inflate.pointer_dereference.331] line 528 dereference failure: deallocated dynamic object in pState->m_dict_ofs: SUCCESS
+[mz_inflate.pointer_dereference.332] line 528 dereference failure: dead object in pState->m_dict_ofs: SUCCESS
+[mz_inflate.pointer_dereference.333] line 528 dereference failure: pointer outside object bounds in pState->m_dict_ofs: SUCCESS
+[mz_inflate.pointer_dereference.334] line 528 dereference failure: invalid integer address in pState->m_dict_ofs: SUCCESS
+[mz_inflate.pointer_dereference.335] line 538 dereference failure: pointer NULL in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.336] line 538 dereference failure: pointer invalid in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.337] line 538 dereference failure: deallocated dynamic object in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.338] line 538 dereference failure: dead object in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.339] line 538 dereference failure: pointer outside object bounds in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.340] line 538 dereference failure: invalid integer address in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.341] line 540 dereference failure: pointer NULL in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.342] line 540 dereference failure: pointer invalid in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.343] line 540 dereference failure: deallocated dynamic object in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.344] line 540 dereference failure: dead object in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.345] line 540 dereference failure: pointer outside object bounds in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.346] line 540 dereference failure: invalid integer address in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.347] line 543 dereference failure: pointer NULL in pStream->avail_in: SUCCESS
+[mz_inflate.pointer_dereference.348] line 543 dereference failure: pointer invalid in pStream->avail_in: SUCCESS
+[mz_inflate.pointer_dereference.349] line 543 dereference failure: deallocated dynamic object in pStream->avail_in: SUCCESS
+[mz_inflate.pointer_dereference.350] line 543 dereference failure: dead object in pStream->avail_in: SUCCESS
+[mz_inflate.pointer_dereference.351] line 543 dereference failure: pointer outside object bounds in pStream->avail_in: SUCCESS
+[mz_inflate.pointer_dereference.352] line 543 dereference failure: invalid integer address in pStream->avail_in: SUCCESS
+[mz_inflate.pointer_dereference.353] line 543 dereference failure: pointer NULL in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.354] line 543 dereference failure: pointer invalid in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.355] line 543 dereference failure: deallocated dynamic object in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.356] line 543 dereference failure: dead object in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.357] line 543 dereference failure: pointer outside object bounds in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.358] line 543 dereference failure: invalid integer address in pStream->avail_out: SUCCESS
+[mz_inflate.pointer_dereference.359] line 543 dereference failure: pointer NULL in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.360] line 543 dereference failure: pointer invalid in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.361] line 543 dereference failure: deallocated dynamic object in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.362] line 543 dereference failure: dead object in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.363] line 543 dereference failure: pointer outside object bounds in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.364] line 543 dereference failure: invalid integer address in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.365] line 547 dereference failure: pointer NULL in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.366] line 547 dereference failure: pointer invalid in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.367] line 547 dereference failure: deallocated dynamic object in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.368] line 547 dereference failure: dead object in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.369] line 547 dereference failure: pointer outside object bounds in pState->m_dict_avail: SUCCESS
+[mz_inflate.pointer_dereference.370] line 547 dereference failure: invalid integer address in pState->m_dict_avail: SUCCESS
+
+../../miniz.c function mz_inflateEnd
+[mz_inflateEnd.pointer_dereference.1] line 554 dereference failure: pointer NULL in pStream->state: SUCCESS
+[mz_inflateEnd.pointer_dereference.2] line 554 dereference failure: pointer invalid in pStream->state: SUCCESS
+[mz_inflateEnd.pointer_dereference.3] line 554 dereference failure: deallocated dynamic object in pStream->state: SUCCESS
+[mz_inflateEnd.pointer_dereference.4] line 554 dereference failure: dead object in pStream->state: SUCCESS
+[mz_inflateEnd.pointer_dereference.5] line 554 dereference failure: pointer outside object bounds in pStream->state: SUCCESS
+[mz_inflateEnd.pointer_dereference.6] line 554 dereference failure: invalid integer address in pStream->state: SUCCESS
+[mz_inflateEnd.pointer_dereference.7] line 556 dereference failure: pointer NULL in pStream->zfree: SUCCESS
+[mz_inflateEnd.pointer_dereference.8] line 556 dereference failure: pointer invalid in pStream->zfree: SUCCESS
+[mz_inflateEnd.pointer_dereference.9] line 556 dereference failure: deallocated dynamic object in pStream->zfree: SUCCESS
+[mz_inflateEnd.pointer_dereference.10] line 556 dereference failure: dead object in pStream->zfree: SUCCESS
+[mz_inflateEnd.pointer_dereference.11] line 556 dereference failure: pointer outside object bounds in pStream->zfree: SUCCESS
+[mz_inflateEnd.pointer_dereference.12] line 556 dereference failure: invalid integer address in pStream->zfree: SUCCESS
+[mz_inflateEnd.pointer_dereference.13] line 556 dereference failure: pointer NULL in pStream->zfree: SUCCESS
+[mz_inflateEnd.pointer_dereference.14] line 556 dereference failure: pointer invalid in pStream->zfree: SUCCESS
+[mz_inflateEnd.pointer_dereference.15] line 556 dereference failure: deallocated dynamic object in pStream->zfree: SUCCESS
+[mz_inflateEnd.pointer_dereference.16] line 556 dereference failure: dead object in pStream->zfree: SUCCESS
+[mz_inflateEnd.pointer_dereference.17] line 556 dereference failure: pointer outside object bounds in pStream->zfree: SUCCESS
+[mz_inflateEnd.pointer_dereference.18] line 556 dereference failure: invalid integer address in pStream->zfree: SUCCESS
+[mz_inflateEnd.pointer_dereference.19] line 556 dereferenced function pointer must be miniz_def_free_func: SUCCESS
+[mz_inflateEnd.pointer_dereference.20] line 556 dereference failure: pointer NULL in pStream->opaque: SUCCESS
+[mz_inflateEnd.pointer_dereference.21] line 556 dereference failure: pointer invalid in pStream->opaque: SUCCESS
+[mz_inflateEnd.pointer_dereference.22] line 556 dereference failure: deallocated dynamic object in pStream->opaque: SUCCESS
+[mz_inflateEnd.pointer_dereference.23] line 556 dereference failure: dead object in pStream->opaque: SUCCESS
+[mz_inflateEnd.pointer_dereference.24] line 556 dereference failure: pointer outside object bounds in pStream->opaque: SUCCESS
+[mz_inflateEnd.pointer_dereference.25] line 556 dereference failure: invalid integer address in pStream->opaque: SUCCESS
+[mz_inflateEnd.pointer_dereference.26] line 556 dereference failure: pointer NULL in pStream->state: SUCCESS
+[mz_inflateEnd.pointer_dereference.27] line 556 dereference failure: pointer invalid in pStream->state: SUCCESS
+[mz_inflateEnd.pointer_dereference.28] line 556 dereference failure: deallocated dynamic object in pStream->state: SUCCESS
+[mz_inflateEnd.pointer_dereference.29] line 556 dereference failure: dead object in pStream->state: SUCCESS
+[mz_inflateEnd.pointer_dereference.30] line 556 dereference failure: pointer outside object bounds in pStream->state: SUCCESS
+[mz_inflateEnd.pointer_dereference.31] line 556 dereference failure: invalid integer address in pStream->state: SUCCESS
+[mz_inflateEnd.pointer_dereference.32] line 557 dereference failure: pointer NULL in pStream->state: SUCCESS
+[mz_inflateEnd.pointer_dereference.33] line 557 dereference failure: pointer invalid in pStream->state: SUCCESS
+[mz_inflateEnd.pointer_dereference.34] line 557 dereference failure: deallocated dynamic object in pStream->state: SUCCESS
+[mz_inflateEnd.pointer_dereference.35] line 557 dereference failure: dead object in pStream->state: SUCCESS
+[mz_inflateEnd.pointer_dereference.36] line 557 dereference failure: pointer outside object bounds in pStream->state: SUCCESS
+[mz_inflateEnd.pointer_dereference.37] line 557 dereference failure: invalid integer address in pStream->state: SUCCESS
+
+../../miniz.c function mz_inflateInit2
+[mz_inflateInit2.overflow.1] line 376 arithmetic overflow on signed unary minus in -window_bits: SUCCESS
+[mz_inflateInit2.pointer_dereference.1] line 379 dereference failure: pointer NULL in pStream->data_type: SUCCESS
+[mz_inflateInit2.pointer_dereference.2] line 379 dereference failure: pointer invalid in pStream->data_type: SUCCESS
+[mz_inflateInit2.pointer_dereference.3] line 379 dereference failure: deallocated dynamic object in pStream->data_type: SUCCESS
+[mz_inflateInit2.pointer_dereference.4] line 379 dereference failure: dead object in pStream->data_type: SUCCESS
+[mz_inflateInit2.pointer_dereference.5] line 379 dereference failure: pointer outside object bounds in pStream->data_type: SUCCESS
+[mz_inflateInit2.pointer_dereference.6] line 379 dereference failure: invalid integer address in pStream->data_type: SUCCESS
+[mz_inflateInit2.pointer_dereference.7] line 380 dereference failure: pointer NULL in pStream->adler: SUCCESS
+[mz_inflateInit2.pointer_dereference.8] line 380 dereference failure: pointer invalid in pStream->adler: SUCCESS
+[mz_inflateInit2.pointer_dereference.9] line 380 dereference failure: deallocated dynamic object in pStream->adler: SUCCESS
+[mz_inflateInit2.pointer_dereference.10] line 380 dereference failure: dead object in pStream->adler: SUCCESS
+[mz_inflateInit2.pointer_dereference.11] line 380 dereference failure: pointer outside object bounds in pStream->adler: SUCCESS
+[mz_inflateInit2.pointer_dereference.12] line 380 dereference failure: invalid integer address in pStream->adler: SUCCESS
+[mz_inflateInit2.pointer_dereference.13] line 381 dereference failure: pointer NULL in pStream->msg: SUCCESS
+[mz_inflateInit2.pointer_dereference.14] line 381 dereference failure: pointer invalid in pStream->msg: SUCCESS
+[mz_inflateInit2.pointer_dereference.15] line 381 dereference failure: deallocated dynamic object in pStream->msg: SUCCESS
+[mz_inflateInit2.pointer_dereference.16] line 381 dereference failure: dead object in pStream->msg: SUCCESS
+[mz_inflateInit2.pointer_dereference.17] line 381 dereference failure: pointer outside object bounds in pStream->msg: SUCCESS
+[mz_inflateInit2.pointer_dereference.18] line 381 dereference failure: invalid integer address in pStream->msg: SUCCESS
+[mz_inflateInit2.pointer_dereference.19] line 382 dereference failure: pointer NULL in pStream->total_in: SUCCESS
+[mz_inflateInit2.pointer_dereference.20] line 382 dereference failure: pointer invalid in pStream->total_in: SUCCESS
+[mz_inflateInit2.pointer_dereference.21] line 382 dereference failure: deallocated dynamic object in pStream->total_in: SUCCESS
+[mz_inflateInit2.pointer_dereference.22] line 382 dereference failure: dead object in pStream->total_in: SUCCESS
+[mz_inflateInit2.pointer_dereference.23] line 382 dereference failure: pointer outside object bounds in pStream->total_in: SUCCESS
+[mz_inflateInit2.pointer_dereference.24] line 382 dereference failure: invalid integer address in pStream->total_in: SUCCESS
+[mz_inflateInit2.pointer_dereference.25] line 383 dereference failure: pointer NULL in pStream->total_out: SUCCESS
+[mz_inflateInit2.pointer_dereference.26] line 383 dereference failure: pointer invalid in pStream->total_out: SUCCESS
+[mz_inflateInit2.pointer_dereference.27] line 383 dereference failure: deallocated dynamic object in pStream->total_out: SUCCESS
+[mz_inflateInit2.pointer_dereference.28] line 383 dereference failure: dead object in pStream->total_out: SUCCESS
+[mz_inflateInit2.pointer_dereference.29] line 383 dereference failure: pointer outside object bounds in pStream->total_out: SUCCESS
+[mz_inflateInit2.pointer_dereference.30] line 383 dereference failure: invalid integer address in pStream->total_out: SUCCESS
+[mz_inflateInit2.pointer_dereference.31] line 384 dereference failure: pointer NULL in pStream->reserved: SUCCESS
+[mz_inflateInit2.pointer_dereference.32] line 384 dereference failure: pointer invalid in pStream->reserved: SUCCESS
+[mz_inflateInit2.pointer_dereference.33] line 384 dereference failure: deallocated dynamic object in pStream->reserved: SUCCESS
+[mz_inflateInit2.pointer_dereference.34] line 384 dereference failure: dead object in pStream->reserved: SUCCESS
+[mz_inflateInit2.pointer_dereference.35] line 384 dereference failure: pointer outside object bounds in pStream->reserved: SUCCESS
+[mz_inflateInit2.pointer_dereference.36] line 384 dereference failure: invalid integer address in pStream->reserved: SUCCESS
+[mz_inflateInit2.pointer_dereference.37] line 385 dereference failure: pointer NULL in pStream->zalloc: SUCCESS
+[mz_inflateInit2.pointer_dereference.38] line 385 dereference failure: pointer invalid in pStream->zalloc: SUCCESS
+[mz_inflateInit2.pointer_dereference.39] line 385 dereference failure: deallocated dynamic object in pStream->zalloc: SUCCESS
+[mz_inflateInit2.pointer_dereference.40] line 385 dereference failure: dead object in pStream->zalloc: SUCCESS
+[mz_inflateInit2.pointer_dereference.41] line 385 dereference failure: pointer outside object bounds in pStream->zalloc: SUCCESS
+[mz_inflateInit2.pointer_dereference.42] line 385 dereference failure: invalid integer address in pStream->zalloc: SUCCESS
+[mz_inflateInit2.pointer_dereference.43] line 387 dereference failure: pointer NULL in pStream->zfree: SUCCESS
+[mz_inflateInit2.pointer_dereference.44] line 387 dereference failure: pointer invalid in pStream->zfree: SUCCESS
+[mz_inflateInit2.pointer_dereference.45] line 387 dereference failure: deallocated dynamic object in pStream->zfree: SUCCESS
+[mz_inflateInit2.pointer_dereference.46] line 387 dereference failure: dead object in pStream->zfree: SUCCESS
+[mz_inflateInit2.pointer_dereference.47] line 387 dereference failure: pointer outside object bounds in pStream->zfree: SUCCESS
+[mz_inflateInit2.pointer_dereference.48] line 387 dereference failure: invalid integer address in pStream->zfree: SUCCESS
+[mz_inflateInit2.pointer_dereference.49] line 390 dereference failure: pointer NULL in pStream->zalloc: SUCCESS
+[mz_inflateInit2.pointer_dereference.50] line 390 dereference failure: pointer invalid in pStream->zalloc: SUCCESS
+[mz_inflateInit2.pointer_dereference.51] line 390 dereference failure: deallocated dynamic object in pStream->zalloc: SUCCESS
+[mz_inflateInit2.pointer_dereference.52] line 390 dereference failure: dead object in pStream->zalloc: SUCCESS
+[mz_inflateInit2.pointer_dereference.53] line 390 dereference failure: pointer outside object bounds in pStream->zalloc: SUCCESS
+[mz_inflateInit2.pointer_dereference.54] line 390 dereference failure: invalid integer address in pStream->zalloc: SUCCESS
+[mz_inflateInit2.pointer_dereference.55] line 390 dereference failure: pointer NULL in pStream->zalloc: SUCCESS
+[mz_inflateInit2.pointer_dereference.56] line 390 dereference failure: pointer invalid in pStream->zalloc: SUCCESS
+[mz_inflateInit2.pointer_dereference.57] line 390 dereference failure: deallocated dynamic object in pStream->zalloc: SUCCESS
+[mz_inflateInit2.pointer_dereference.58] line 390 dereference failure: dead object in pStream->zalloc: SUCCESS
+[mz_inflateInit2.pointer_dereference.59] line 390 dereference failure: pointer outside object bounds in pStream->zalloc: SUCCESS
+[mz_inflateInit2.pointer_dereference.60] line 390 dereference failure: invalid integer address in pStream->zalloc: SUCCESS
+[mz_inflateInit2.pointer_dereference.61] line 390 dereferenced function pointer must be miniz_def_alloc_func: SUCCESS
+[mz_inflateInit2.pointer_dereference.62] line 390 dereference failure: pointer NULL in pStream->opaque: SUCCESS
+[mz_inflateInit2.pointer_dereference.63] line 390 dereference failure: pointer invalid in pStream->opaque: SUCCESS
+[mz_inflateInit2.pointer_dereference.64] line 390 dereference failure: deallocated dynamic object in pStream->opaque: SUCCESS
+[mz_inflateInit2.pointer_dereference.65] line 390 dereference failure: dead object in pStream->opaque: SUCCESS
+[mz_inflateInit2.pointer_dereference.66] line 390 dereference failure: pointer outside object bounds in pStream->opaque: SUCCESS
+[mz_inflateInit2.pointer_dereference.67] line 390 dereference failure: invalid integer address in pStream->opaque: SUCCESS
+[mz_inflateInit2.pointer_dereference.68] line 394 dereference failure: pointer NULL in pStream->state: SUCCESS
+[mz_inflateInit2.pointer_dereference.69] line 394 dereference failure: pointer invalid in pStream->state: SUCCESS
+[mz_inflateInit2.pointer_dereference.70] line 394 dereference failure: deallocated dynamic object in pStream->state: SUCCESS
+[mz_inflateInit2.pointer_dereference.71] line 394 dereference failure: dead object in pStream->state: SUCCESS
+[mz_inflateInit2.pointer_dereference.72] line 394 dereference failure: pointer outside object bounds in pStream->state: SUCCESS
+[mz_inflateInit2.pointer_dereference.73] line 394 dereference failure: invalid integer address in pStream->state: SUCCESS
+[mz_inflateInit2.pointer_dereference.74] line 396 dereference failure: pointer NULL in (&pDecomp->m_decomp)->m_state: SUCCESS
+[mz_inflateInit2.pointer_dereference.75] line 396 dereference failure: deallocated dynamic object in (&pDecomp->m_decomp)->m_state: SUCCESS
+[mz_inflateInit2.pointer_dereference.76] line 396 dereference failure: dead object in (&pDecomp->m_decomp)->m_state: SUCCESS
+[mz_inflateInit2.pointer_dereference.77] line 396 dereference failure: pointer outside object bounds in (&pDecomp->m_decomp)->m_state: SUCCESS
+[mz_inflateInit2.pointer_dereference.78] line 397 dereference failure: pointer NULL in pDecomp->m_dict_ofs: SUCCESS
+[mz_inflateInit2.pointer_dereference.79] line 397 dereference failure: pointer invalid in pDecomp->m_dict_ofs: SUCCESS
+[mz_inflateInit2.pointer_dereference.80] line 397 dereference failure: deallocated dynamic object in pDecomp->m_dict_ofs: SUCCESS
+[mz_inflateInit2.pointer_dereference.81] line 397 dereference failure: dead object in pDecomp->m_dict_ofs: SUCCESS
+[mz_inflateInit2.pointer_dereference.82] line 397 dereference failure: pointer outside object bounds in pDecomp->m_dict_ofs: SUCCESS
+[mz_inflateInit2.pointer_dereference.83] line 397 dereference failure: invalid integer address in pDecomp->m_dict_ofs: SUCCESS
+[mz_inflateInit2.pointer_dereference.84] line 398 dereference failure: pointer NULL in pDecomp->m_dict_avail: SUCCESS
+[mz_inflateInit2.pointer_dereference.85] line 398 dereference failure: pointer invalid in pDecomp->m_dict_avail: SUCCESS
+[mz_inflateInit2.pointer_dereference.86] line 398 dereference failure: deallocated dynamic object in pDecomp->m_dict_avail: SUCCESS
+[mz_inflateInit2.pointer_dereference.87] line 398 dereference failure: dead object in pDecomp->m_dict_avail: SUCCESS
+[mz_inflateInit2.pointer_dereference.88] line 398 dereference failure: pointer outside object bounds in pDecomp->m_dict_avail: SUCCESS
+[mz_inflateInit2.pointer_dereference.89] line 398 dereference failure: invalid integer address in pDecomp->m_dict_avail: SUCCESS
+[mz_inflateInit2.pointer_dereference.90] line 399 dereference failure: pointer NULL in pDecomp->m_last_status: SUCCESS
+[mz_inflateInit2.pointer_dereference.91] line 399 dereference failure: pointer invalid in pDecomp->m_last_status: SUCCESS
+[mz_inflateInit2.pointer_dereference.92] line 399 dereference failure: deallocated dynamic object in pDecomp->m_last_status: SUCCESS
+[mz_inflateInit2.pointer_dereference.93] line 399 dereference failure: dead object in pDecomp->m_last_status: SUCCESS
+[mz_inflateInit2.pointer_dereference.94] line 399 dereference failure: pointer outside object bounds in pDecomp->m_last_status: SUCCESS
+[mz_inflateInit2.pointer_dereference.95] line 399 dereference failure: invalid integer address in pDecomp->m_last_status: SUCCESS
+[mz_inflateInit2.pointer_dereference.96] line 400 dereference failure: pointer NULL in pDecomp->m_first_call: SUCCESS
+[mz_inflateInit2.pointer_dereference.97] line 400 dereference failure: pointer invalid in pDecomp->m_first_call: SUCCESS
+[mz_inflateInit2.pointer_dereference.98] line 400 dereference failure: deallocated dynamic object in pDecomp->m_first_call: SUCCESS
+[mz_inflateInit2.pointer_dereference.99] line 400 dereference failure: dead object in pDecomp->m_first_call: SUCCESS
+[mz_inflateInit2.pointer_dereference.100] line 400 dereference failure: pointer outside object bounds in pDecomp->m_first_call: SUCCESS
+[mz_inflateInit2.pointer_dereference.101] line 400 dereference failure: invalid integer address in pDecomp->m_first_call: SUCCESS
+[mz_inflateInit2.pointer_dereference.102] line 401 dereference failure: pointer NULL in pDecomp->m_has_flushed: SUCCESS
+[mz_inflateInit2.pointer_dereference.103] line 401 dereference failure: pointer invalid in pDecomp->m_has_flushed: SUCCESS
+[mz_inflateInit2.pointer_dereference.104] line 401 dereference failure: deallocated dynamic object in pDecomp->m_has_flushed: SUCCESS
+[mz_inflateInit2.pointer_dereference.105] line 401 dereference failure: dead object in pDecomp->m_has_flushed: SUCCESS
+[mz_inflateInit2.pointer_dereference.106] line 401 dereference failure: pointer outside object bounds in pDecomp->m_has_flushed: SUCCESS
+[mz_inflateInit2.pointer_dereference.107] line 401 dereference failure: invalid integer address in pDecomp->m_has_flushed: SUCCESS
+[mz_inflateInit2.pointer_dereference.108] line 402 dereference failure: pointer NULL in pDecomp->m_window_bits: SUCCESS
+[mz_inflateInit2.pointer_dereference.109] line 402 dereference failure: pointer invalid in pDecomp->m_window_bits: SUCCESS
+[mz_inflateInit2.pointer_dereference.110] line 402 dereference failure: deallocated dynamic object in pDecomp->m_window_bits: SUCCESS
+[mz_inflateInit2.pointer_dereference.111] line 402 dereference failure: dead object in pDecomp->m_window_bits: SUCCESS
+[mz_inflateInit2.pointer_dereference.112] line 402 dereference failure: pointer outside object bounds in pDecomp->m_window_bits: SUCCESS
+[mz_inflateInit2.pointer_dereference.113] line 402 dereference failure: invalid integer address in pDecomp->m_window_bits: SUCCESS
+
+../../miniz.c function mz_inflateReset
+[mz_inflateReset.pointer_dereference.1] line 418 dereference failure: pointer NULL in pStream->data_type: SUCCESS
+[mz_inflateReset.pointer_dereference.2] line 418 dereference failure: pointer invalid in pStream->data_type: SUCCESS
+[mz_inflateReset.pointer_dereference.3] line 418 dereference failure: deallocated dynamic object in pStream->data_type: SUCCESS
+[mz_inflateReset.pointer_dereference.4] line 418 dereference failure: dead object in pStream->data_type: SUCCESS
+[mz_inflateReset.pointer_dereference.5] line 418 dereference failure: pointer outside object bounds in pStream->data_type: SUCCESS
+[mz_inflateReset.pointer_dereference.6] line 418 dereference failure: invalid integer address in pStream->data_type: SUCCESS
+[mz_inflateReset.pointer_dereference.7] line 419 dereference failure: pointer NULL in pStream->adler: SUCCESS
+[mz_inflateReset.pointer_dereference.8] line 419 dereference failure: pointer invalid in pStream->adler: SUCCESS
+[mz_inflateReset.pointer_dereference.9] line 419 dereference failure: deallocated dynamic object in pStream->adler: SUCCESS
+[mz_inflateReset.pointer_dereference.10] line 419 dereference failure: dead object in pStream->adler: SUCCESS
+[mz_inflateReset.pointer_dereference.11] line 419 dereference failure: pointer outside object bounds in pStream->adler: SUCCESS
+[mz_inflateReset.pointer_dereference.12] line 419 dereference failure: invalid integer address in pStream->adler: SUCCESS
+[mz_inflateReset.pointer_dereference.13] line 420 dereference failure: pointer NULL in pStream->msg: SUCCESS
+[mz_inflateReset.pointer_dereference.14] line 420 dereference failure: pointer invalid in pStream->msg: SUCCESS
+[mz_inflateReset.pointer_dereference.15] line 420 dereference failure: deallocated dynamic object in pStream->msg: SUCCESS
+[mz_inflateReset.pointer_dereference.16] line 420 dereference failure: dead object in pStream->msg: SUCCESS
+[mz_inflateReset.pointer_dereference.17] line 420 dereference failure: pointer outside object bounds in pStream->msg: SUCCESS
+[mz_inflateReset.pointer_dereference.18] line 420 dereference failure: invalid integer address in pStream->msg: SUCCESS
+[mz_inflateReset.pointer_dereference.19] line 421 dereference failure: pointer NULL in pStream->total_in: SUCCESS
+[mz_inflateReset.pointer_dereference.20] line 421 dereference failure: pointer invalid in pStream->total_in: SUCCESS
+[mz_inflateReset.pointer_dereference.21] line 421 dereference failure: deallocated dynamic object in pStream->total_in: SUCCESS
+[mz_inflateReset.pointer_dereference.22] line 421 dereference failure: dead object in pStream->total_in: SUCCESS
+[mz_inflateReset.pointer_dereference.23] line 421 dereference failure: pointer outside object bounds in pStream->total_in: SUCCESS
+[mz_inflateReset.pointer_dereference.24] line 421 dereference failure: invalid integer address in pStream->total_in: SUCCESS
+[mz_inflateReset.pointer_dereference.25] line 422 dereference failure: pointer NULL in pStream->total_out: SUCCESS
+[mz_inflateReset.pointer_dereference.26] line 422 dereference failure: pointer invalid in pStream->total_out: SUCCESS
+[mz_inflateReset.pointer_dereference.27] line 422 dereference failure: deallocated dynamic object in pStream->total_out: SUCCESS
+[mz_inflateReset.pointer_dereference.28] line 422 dereference failure: dead object in pStream->total_out: SUCCESS
+[mz_inflateReset.pointer_dereference.29] line 422 dereference failure: pointer outside object bounds in pStream->total_out: SUCCESS
+[mz_inflateReset.pointer_dereference.30] line 422 dereference failure: invalid integer address in pStream->total_out: SUCCESS
+[mz_inflateReset.pointer_dereference.31] line 423 dereference failure: pointer NULL in pStream->reserved: SUCCESS
+[mz_inflateReset.pointer_dereference.32] line 423 dereference failure: pointer invalid in pStream->reserved: SUCCESS
+[mz_inflateReset.pointer_dereference.33] line 423 dereference failure: deallocated dynamic object in pStream->reserved: SUCCESS
+[mz_inflateReset.pointer_dereference.34] line 423 dereference failure: dead object in pStream->reserved: SUCCESS
+[mz_inflateReset.pointer_dereference.35] line 423 dereference failure: pointer outside object bounds in pStream->reserved: SUCCESS
+[mz_inflateReset.pointer_dereference.36] line 423 dereference failure: invalid integer address in pStream->reserved: SUCCESS
+[mz_inflateReset.pointer_dereference.37] line 425 dereference failure: pointer NULL in pStream->state: SUCCESS
+[mz_inflateReset.pointer_dereference.38] line 425 dereference failure: pointer invalid in pStream->state: SUCCESS
+[mz_inflateReset.pointer_dereference.39] line 425 dereference failure: deallocated dynamic object in pStream->state: SUCCESS
+[mz_inflateReset.pointer_dereference.40] line 425 dereference failure: dead object in pStream->state: SUCCESS
+[mz_inflateReset.pointer_dereference.41] line 425 dereference failure: pointer outside object bounds in pStream->state: SUCCESS
+[mz_inflateReset.pointer_dereference.42] line 425 dereference failure: invalid integer address in pStream->state: SUCCESS
+[mz_inflateReset.pointer_dereference.43] line 427 dereference failure: pointer NULL in (&pDecomp->m_decomp)->m_state: SUCCESS
+[mz_inflateReset.pointer_dereference.44] line 427 dereference failure: deallocated dynamic object in (&pDecomp->m_decomp)->m_state: SUCCESS
+[mz_inflateReset.pointer_dereference.45] line 427 dereference failure: dead object in (&pDecomp->m_decomp)->m_state: SUCCESS
+[mz_inflateReset.pointer_dereference.46] line 427 dereference failure: pointer outside object bounds in (&pDecomp->m_decomp)->m_state: SUCCESS
+[mz_inflateReset.pointer_dereference.47] line 428 dereference failure: pointer NULL in pDecomp->m_dict_ofs: SUCCESS
+[mz_inflateReset.pointer_dereference.48] line 428 dereference failure: pointer invalid in pDecomp->m_dict_ofs: SUCCESS
+[mz_inflateReset.pointer_dereference.49] line 428 dereference failure: deallocated dynamic object in pDecomp->m_dict_ofs: SUCCESS
+[mz_inflateReset.pointer_dereference.50] line 428 dereference failure: dead object in pDecomp->m_dict_ofs: SUCCESS
+[mz_inflateReset.pointer_dereference.51] line 428 dereference failure: pointer outside object bounds in pDecomp->m_dict_ofs: SUCCESS
+[mz_inflateReset.pointer_dereference.52] line 428 dereference failure: invalid integer address in pDecomp->m_dict_ofs: SUCCESS
+[mz_inflateReset.pointer_dereference.53] line 429 dereference failure: pointer NULL in pDecomp->m_dict_avail: SUCCESS
+[mz_inflateReset.pointer_dereference.54] line 429 dereference failure: pointer invalid in pDecomp->m_dict_avail: SUCCESS
+[mz_inflateReset.pointer_dereference.55] line 429 dereference failure: deallocated dynamic object in pDecomp->m_dict_avail: SUCCESS
+[mz_inflateReset.pointer_dereference.56] line 429 dereference failure: dead object in pDecomp->m_dict_avail: SUCCESS
+[mz_inflateReset.pointer_dereference.57] line 429 dereference failure: pointer outside object bounds in pDecomp->m_dict_avail: SUCCESS
+[mz_inflateReset.pointer_dereference.58] line 429 dereference failure: invalid integer address in pDecomp->m_dict_avail: SUCCESS
+[mz_inflateReset.pointer_dereference.59] line 430 dereference failure: pointer NULL in pDecomp->m_last_status: SUCCESS
+[mz_inflateReset.pointer_dereference.60] line 430 dereference failure: pointer invalid in pDecomp->m_last_status: SUCCESS
+[mz_inflateReset.pointer_dereference.61] line 430 dereference failure: deallocated dynamic object in pDecomp->m_last_status: SUCCESS
+[mz_inflateReset.pointer_dereference.62] line 430 dereference failure: dead object in pDecomp->m_last_status: SUCCESS
+[mz_inflateReset.pointer_dereference.63] line 430 dereference failure: pointer outside object bounds in pDecomp->m_last_status: SUCCESS
+[mz_inflateReset.pointer_dereference.64] line 430 dereference failure: invalid integer address in pDecomp->m_last_status: SUCCESS
+[mz_inflateReset.pointer_dereference.65] line 431 dereference failure: pointer NULL in pDecomp->m_first_call: SUCCESS
+[mz_inflateReset.pointer_dereference.66] line 431 dereference failure: pointer invalid in pDecomp->m_first_call: SUCCESS
+[mz_inflateReset.pointer_dereference.67] line 431 dereference failure: deallocated dynamic object in pDecomp->m_first_call: SUCCESS
+[mz_inflateReset.pointer_dereference.68] line 431 dereference failure: dead object in pDecomp->m_first_call: SUCCESS
+[mz_inflateReset.pointer_dereference.69] line 431 dereference failure: pointer outside object bounds in pDecomp->m_first_call: SUCCESS
+[mz_inflateReset.pointer_dereference.70] line 431 dereference failure: invalid integer address in pDecomp->m_first_call: SUCCESS
+[mz_inflateReset.pointer_dereference.71] line 432 dereference failure: pointer NULL in pDecomp->m_has_flushed: SUCCESS
+[mz_inflateReset.pointer_dereference.72] line 432 dereference failure: pointer invalid in pDecomp->m_has_flushed: SUCCESS
+[mz_inflateReset.pointer_dereference.73] line 432 dereference failure: deallocated dynamic object in pDecomp->m_has_flushed: SUCCESS
+[mz_inflateReset.pointer_dereference.74] line 432 dereference failure: dead object in pDecomp->m_has_flushed: SUCCESS
+[mz_inflateReset.pointer_dereference.75] line 432 dereference failure: pointer outside object bounds in pDecomp->m_has_flushed: SUCCESS
+[mz_inflateReset.pointer_dereference.76] line 432 dereference failure: invalid integer address in pDecomp->m_has_flushed: SUCCESS
+
+../../miniz.c function mz_uncompress2
+[mz_uncompress2.pointer_dereference.1] line 568 dereference failure: pointer NULL in *pSource_len: SUCCESS
+[mz_uncompress2.pointer_dereference.2] line 568 dereference failure: pointer invalid in *pSource_len: SUCCESS
+[mz_uncompress2.pointer_dereference.3] line 568 dereference failure: deallocated dynamic object in *pSource_len: SUCCESS
+[mz_uncompress2.pointer_dereference.4] line 568 dereference failure: dead object in *pSource_len: SUCCESS
+[mz_uncompress2.pointer_dereference.5] line 568 dereference failure: pointer outside object bounds in *pSource_len: SUCCESS
+[mz_uncompress2.pointer_dereference.6] line 568 dereference failure: invalid integer address in *pSource_len: SUCCESS
+[mz_uncompress2.pointer_dereference.7] line 568 dereference failure: pointer NULL in *pDest_len: SUCCESS
+[mz_uncompress2.pointer_dereference.8] line 568 dereference failure: pointer invalid in *pDest_len: SUCCESS
+[mz_uncompress2.pointer_dereference.9] line 568 dereference failure: deallocated dynamic object in *pDest_len: SUCCESS
+[mz_uncompress2.pointer_dereference.10] line 568 dereference failure: dead object in *pDest_len: SUCCESS
+[mz_uncompress2.pointer_dereference.11] line 568 dereference failure: pointer outside object bounds in *pDest_len: SUCCESS
+[mz_uncompress2.pointer_dereference.12] line 568 dereference failure: invalid integer address in *pDest_len: SUCCESS
+[mz_uncompress2.pointer_dereference.13] line 572 dereference failure: pointer NULL in *pSource_len: SUCCESS
+[mz_uncompress2.pointer_dereference.14] line 572 dereference failure: pointer invalid in *pSource_len: SUCCESS
+[mz_uncompress2.pointer_dereference.15] line 572 dereference failure: deallocated dynamic object in *pSource_len: SUCCESS
+[mz_uncompress2.pointer_dereference.16] line 572 dereference failure: dead object in *pSource_len: SUCCESS
+[mz_uncompress2.pointer_dereference.17] line 572 dereference failure: pointer outside object bounds in *pSource_len: SUCCESS
+[mz_uncompress2.pointer_dereference.18] line 572 dereference failure: invalid integer address in *pSource_len: SUCCESS
+[mz_uncompress2.pointer_dereference.19] line 574 dereference failure: pointer NULL in *pDest_len: SUCCESS
+[mz_uncompress2.pointer_dereference.20] line 574 dereference failure: pointer invalid in *pDest_len: SUCCESS
+[mz_uncompress2.pointer_dereference.21] line 574 dereference failure: deallocated dynamic object in *pDest_len: SUCCESS
+[mz_uncompress2.pointer_dereference.22] line 574 dereference failure: dead object in *pDest_len: SUCCESS
+[mz_uncompress2.pointer_dereference.23] line 574 dereference failure: pointer outside object bounds in *pDest_len: SUCCESS
+[mz_uncompress2.pointer_dereference.24] line 574 dereference failure: invalid integer address in *pDest_len: SUCCESS
+[mz_uncompress2.pointer_dereference.25] line 581 dereference failure: pointer NULL in *pSource_len: SUCCESS
+[mz_uncompress2.pointer_dereference.26] line 581 dereference failure: pointer invalid in *pSource_len: SUCCESS
+[mz_uncompress2.pointer_dereference.27] line 581 dereference failure: deallocated dynamic object in *pSource_len: SUCCESS
+[mz_uncompress2.pointer_dereference.28] line 581 dereference failure: dead object in *pSource_len: SUCCESS
+[mz_uncompress2.pointer_dereference.29] line 581 dereference failure: pointer outside object bounds in *pSource_len: SUCCESS
+[mz_uncompress2.pointer_dereference.30] line 581 dereference failure: invalid integer address in *pSource_len: SUCCESS
+[mz_uncompress2.pointer_dereference.31] line 587 dereference failure: pointer NULL in *pDest_len: SUCCESS
+[mz_uncompress2.pointer_dereference.32] line 587 dereference failure: pointer invalid in *pDest_len: SUCCESS
+[mz_uncompress2.pointer_dereference.33] line 587 dereference failure: deallocated dynamic object in *pDest_len: SUCCESS
+[mz_uncompress2.pointer_dereference.34] line 587 dereference failure: dead object in *pDest_len: SUCCESS
+[mz_uncompress2.pointer_dereference.35] line 587 dereference failure: pointer outside object bounds in *pDest_len: SUCCESS
+[mz_uncompress2.pointer_dereference.36] line 587 dereference failure: invalid integer address in *pDest_len: SUCCESS
+
+/Library/Developer/CommandLineTools/SDKs/MacOSX15.sdk/usr/include/_stdio.h function __sputc
+[__sputc.overflow.1] line 362 arithmetic overflow on signed - in _p->_w - 1: SUCCESS
+[__sputc.pointer_dereference.1] line 362 dereference failure: pointer NULL in _p->_w: SUCCESS
+[__sputc.pointer_dereference.2] line 362 dereference failure: pointer invalid in _p->_w: SUCCESS
+[__sputc.pointer_dereference.3] line 362 dereference failure: deallocated dynamic object in _p->_w: SUCCESS
+[__sputc.pointer_dereference.4] line 362 dereference failure: dead object in _p->_w: SUCCESS
+[__sputc.pointer_dereference.5] line 362 dereference failure: pointer outside object bounds in _p->_w: SUCCESS
+[__sputc.pointer_dereference.6] line 362 dereference failure: invalid integer address in _p->_w: SUCCESS
+[__sputc.pointer_dereference.7] line 362 dereference failure: pointer NULL in _p->_w: SUCCESS
+[__sputc.pointer_dereference.8] line 362 dereference failure: pointer invalid in _p->_w: SUCCESS
+[__sputc.pointer_dereference.9] line 362 dereference failure: deallocated dynamic object in _p->_w: SUCCESS
+[__sputc.pointer_dereference.10] line 362 dereference failure: dead object in _p->_w: SUCCESS
+[__sputc.pointer_dereference.11] line 362 dereference failure: pointer outside object bounds in _p->_w: SUCCESS
+[__sputc.pointer_dereference.12] line 362 dereference failure: invalid integer address in _p->_w: SUCCESS
+[__sputc.pointer_dereference.13] line 362 dereference failure: pointer NULL in _p->_lbfsize: SUCCESS
+[__sputc.pointer_dereference.14] line 362 dereference failure: pointer invalid in _p->_lbfsize: SUCCESS
+[__sputc.pointer_dereference.15] line 362 dereference failure: deallocated dynamic object in _p->_lbfsize: SUCCESS
+[__sputc.pointer_dereference.16] line 362 dereference failure: dead object in _p->_lbfsize: SUCCESS
+[__sputc.pointer_dereference.17] line 362 dereference failure: pointer outside object bounds in _p->_lbfsize: SUCCESS
+[__sputc.pointer_dereference.18] line 362 dereference failure: invalid integer address in _p->_lbfsize: SUCCESS
+[__sputc.pointer_dereference.19] line 363 dereference failure: pointer NULL in _p->_p: SUCCESS
+[__sputc.pointer_dereference.20] line 363 dereference failure: pointer invalid in _p->_p: SUCCESS
+[__sputc.pointer_dereference.21] line 363 dereference failure: deallocated dynamic object in _p->_p: SUCCESS
+[__sputc.pointer_dereference.22] line 363 dereference failure: dead object in _p->_p: SUCCESS
+[__sputc.pointer_dereference.23] line 363 dereference failure: pointer outside object bounds in _p->_p: SUCCESS
+[__sputc.pointer_dereference.24] line 363 dereference failure: invalid integer address in _p->_p: SUCCESS
+[__sputc.pointer_dereference.25] line 363 dereference failure: pointer NULL in *tmp_post: SUCCESS
+[__sputc.pointer_dereference.26] line 363 dereference failure: pointer invalid in *tmp_post: SUCCESS
+[__sputc.pointer_dereference.27] line 363 dereference failure: deallocated dynamic object in *tmp_post: SUCCESS
+[__sputc.pointer_dereference.28] line 363 dereference failure: dead object in *tmp_post: SUCCESS
+[__sputc.pointer_dereference.29] line 363 dereference failure: pointer outside object bounds in *tmp_post: SUCCESS
+[__sputc.pointer_dereference.30] line 363 dereference failure: invalid integer address in *tmp_post: SUCCESS
+
+verify_adler32_with_spec.c function main
+[main.assertion.1] line 43 assertion ADLER32_POST(result): SUCCESS
+[main.assertion.2] line 47 assertion result == result2: SUCCESS
+
+verify_adler32_with_spec.c function mz_adler32_verified
+[mz_adler32_verified.pointer_primitives.1] line 18 pointer invalid in R_OK(ptr, buf_len): SUCCESS
+[mz_adler32_verified.pointer_primitives.2] line 18 deallocated dynamic object in R_OK(ptr, buf_len): SUCCESS
+[mz_adler32_verified.pointer_primitives.3] line 18 dead object in R_OK(ptr, buf_len): SUCCESS
+[mz_adler32_verified.pointer_primitives.4] line 18 pointer outside object bounds in R_OK(ptr, buf_len): SUCCESS
+[mz_adler32_verified.assertion.1] line 24 assertion ADLER32_POST(result): SUCCESS
+
+** 0 of 1078 failed (1 iterations)
+VERIFICATION SUCCESSFUL
