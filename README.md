@@ -332,3 +332,8 @@ cat results/test_null_pointers.log
 - **miniz_tinfl.h / miniz_tinfl.c**: Decompressor (inflate) implementation
 - **miniz_zip.h / miniz_zip.c**: ZIP archive read/write functionality
 - **miniz_export.h**: Export symbol definitions
+
+## Team Members
+
+- Yankun Li (yl6022)
+- Zhenghang Zhao (zz3410)
